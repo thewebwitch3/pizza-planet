@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<label for="answer" id="answer-label">
 			What name should we put on the order?
 		</label>

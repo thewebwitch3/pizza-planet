@@ -9,38 +9,38 @@
 */
 
 @font-face {
-	font-family: "PizzaPlanetName";
-	src: url("../../public/fonts/brand-name.ttf") format("truetype");
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
+  font-family: 'PizzaPlanetName';
+  src: url('../../public/fonts/brand-name.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
 }
 .brand-name,
 .footer-brand,
 .logo-hero-title {
-	font-family: "PizzaPlanetName", Impact, sans-serif;
-	font-weight: 400;
-	letter-spacing: 0.015em;
+  font-family: 'PizzaPlanetName', Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.015em;
 }
 .brand-name {
-	font-size: clamp(1.15rem, 2vw, 1.75rem);
-	line-height: 1.05;
+  font-size: clamp(1.15rem, 2vw, 1.75rem);
+  line-height: 1.05;
 }
 .footer-brand {
-	font-size: clamp(1.3rem, 2vw, 2rem);
-	line-height: 1.1;
+  font-size: clamp(1.3rem, 2vw, 2rem);
+  line-height: 1.1;
 }
 .logo-hero-title {
-	font-size: clamp(2.5rem, 7vw, 6.5rem);
-	line-height: 1.05;
-	text-align: center;
-	overflow-wrap: anywhere;
+  font-size: clamp(2.5rem, 7vw, 6.5rem);
+  line-height: 1.05;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 @media (max-width: 600px) {
-	.logo-hero-title {
-		font-size: clamp(2rem, 10vw, 3.8rem);
-	}
-	.brand-name {
-		font-size: clamp(1.05rem, 4.8vw, 1.45rem);
-	}
+  .logo-hero-title {
+    font-size: clamp(2rem, 10vw, 3.8rem);
+  }
+  .brand-name {
+    font-size: clamp(1.05rem, 4.8vw, 1.45rem);
+  }
 }

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="visit-cta section-spaced-small">
 			<h2 class="display">
 				Skip the phone

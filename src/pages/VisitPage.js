@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<main id="main-content" tabindex="-1" data-page="visit">
 			<div data-component="src/components/visit/VisitHeader.js">
 			</div>

@@ -11,11 +11,11 @@
 import { NAV_ITEMS } from '../../data/navigation.js';
 
 export default function render() {
-	const links = NAV_ITEMS
-		.map((item) => `<a href="${item.to}">${item.label}</a>`)
-		.join('');
+  const links = NAV_ITEMS.map(
+    (item) => `<a href="${item.to}">${item.label}</a>`
+  ).join('');
 
-	return `
+  return `
 		<nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation">
 			${links}
 		</nav>

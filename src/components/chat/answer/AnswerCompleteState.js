@@ -10,7 +10,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="answer-complete" data-answer-complete hidden>
 			<p data-complete-question>
 				Thanks for ordering with us.

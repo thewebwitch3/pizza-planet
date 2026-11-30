@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<header class="page-head visit">
 			<div class="container">
 				<div class="eyebrow">

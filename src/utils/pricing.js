@@ -9,9 +9,9 @@
 */
 
 export const SIZE_PRICES = Object.freeze({
-	small: 8.99,
-	medium: 13.99,
-	large: 17.99,
+  small: 8.99,
+  medium: 13.99,
+  large: 17.99,
 });
 
 export const TAX_RATE = 0.1;
@@ -28,11 +28,11 @@ export const formatCurrency = (value) => `$${Number(value).toFixed(2)}`;
 
 /** Rounds each pizza line before aggregation so receipt lines and the final subtotal stay consistent. */
 export const lineTotalFor = (unitPrice, quantity) =>
-	round2(unitPrice * quantity);
+  round2(unitPrice * quantity);
 
 /** Keeps carryout explicitly free while centralizing the only fulfillment surcharge. */
 export const deliveryFeeFor = (order) =>
-	order.fulfillment === "delivery" ? DELIVERY_FEE : CARRY_OUT_FEE;
+  order.fulfillment === 'delivery' ? DELIVERY_FEE : CARRY_OUT_FEE;
 
 /**
  * Calculates every receipt total from the current order state.
@@ -40,16 +40,16 @@ export const deliveryFeeFor = (order) =>
  * Pizza Planet's browser demo then adds tax and optional tip to produce the checkout `total`.
  */
 export function computeTotals(order) {
-	const subtotal = round2(
-		order.pizzas.reduce((sum, pizza) => sum + pizza.lineTotal, 0),
-	);
-	const tax = round2(subtotal * TAX_RATE);
-	const deliveryFee = round2(deliveryFeeFor(order));
-	const tip = round2(order.tip);
-	const totalCost = round2(subtotal + deliveryFee);
-	const total = round2(totalCost + tax + tip);
+  const subtotal = round2(
+    order.pizzas.reduce((sum, pizza) => sum + pizza.lineTotal, 0)
+  );
+  const tax = round2(subtotal * TAX_RATE);
+  const deliveryFee = round2(deliveryFeeFor(order));
+  const tip = round2(order.tip);
+  const totalCost = round2(subtotal + deliveryFee);
+  const total = round2(totalCost + tax + tip);
 
-	return { subtotal, tax, deliveryFee, tip, totalCost, total };
+  return { subtotal, tax, deliveryFee, tip, totalCost, total };
 }
 
 /** The $50 threshold awards a future-order coupon; it never discounts the current checkout. */

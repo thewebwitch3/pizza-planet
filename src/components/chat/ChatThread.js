@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="thread" id="thread" role="log" aria-live="polite" aria-relevant="additions" aria-label="Order conversation">
 		</div>
 	`;

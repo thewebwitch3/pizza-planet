@@ -10,12 +10,14 @@
 
 import { MILESTONES } from '../../data/site.js';
 export default function render() {
-	return `
+  return `
 		<ol class="timeline" id="story-timeline">
-			${MILESTONES.map((_, index) => `
+			${MILESTONES.map(
+        (_, index) => `
 			<div data-component="src/components/story/StoryMilestone.js" data-index="${index}">
 			</div>
-			`).join('')}
+			`
+      ).join('')}
 		</ol>
 	`;
 }

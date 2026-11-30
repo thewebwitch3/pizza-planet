@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<figure class="oven">
 			<img alt="Pizza oven" src="../public/pizza-oven.jpg" loading="lazy" decoding="async"/>
 			<figcaption>

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="cta">
 			<h2 class="display">
 				Hungry yet?

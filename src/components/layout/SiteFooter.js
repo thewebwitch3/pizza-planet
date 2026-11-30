@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<footer class="site-footer">
 			<div class="container footer-grid">
 				<div data-component="src/components/layout/FooterBrand.js">

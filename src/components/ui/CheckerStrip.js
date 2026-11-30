@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="checker">
 		</div>
 	`;

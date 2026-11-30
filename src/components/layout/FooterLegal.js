@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="legal">
 			Demo site — no real orders, kitchen, or payments. Card fields are for demonstration only.
 		</div>

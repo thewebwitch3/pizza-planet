@@ -10,7 +10,7 @@
 
 import { SHOP } from '../../data/site.js';
 export default function render() {
-	return `
+  return `
 		<a class="phone" href="${SHOP.phoneHref}">
 			${SHOP.phone}
 		</a>

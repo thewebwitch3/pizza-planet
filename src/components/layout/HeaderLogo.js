@@ -10,7 +10,7 @@
 
 import { IMAGES, SHOP } from '../../data/site.js';
 export default function render() {
-	return `
+  return `
 		<a class="brand" href="order.html" aria-label="Pizza Planet home">
 			<img class="brand-logo" src="${IMAGES.logo}" alt="" width="1320" height="1320" decoding="async">
 			<span class="brand-copy">

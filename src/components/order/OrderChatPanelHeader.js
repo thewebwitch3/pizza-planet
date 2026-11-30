@@ -10,7 +10,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="chat-head">
 			<h2 class="display">
 				Order Counter

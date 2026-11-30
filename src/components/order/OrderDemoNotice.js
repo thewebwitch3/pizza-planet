@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<p class="demo-note">
 			This is a demonstration. Card fields accept fictional information only, no payment is processed, and nothing but the last four digits is ever shown.
 		</p>

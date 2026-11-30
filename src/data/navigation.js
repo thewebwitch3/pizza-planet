@@ -9,8 +9,8 @@
 */
 
 export const NAV_ITEMS = [
-	{ to: "order.html", label: "Order" },
-	{ to: "menu.html", label: "Menu" },
-	{ to: "story.html", label: "Our Story" },
-	{ to: "visit.html", label: "Visit" },
+  { to: 'order.html', label: 'Order' },
+  { to: 'menu.html', label: 'Menu' },
+  { to: 'story.html', label: 'Our Story' },
+  { to: 'visit.html', label: 'Visit' },
 ];

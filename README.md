@@ -4,7 +4,7 @@ Document Title: Pizza Planet
 Author: Alysha Pursley
 Date: August 2026
 -->
- 
+
 <div align="center">
  
 <img src="./public/pizza-planet-logo.png" alt="Pizza Planet Logo" width="512px" height="auto">
@@ -152,9 +152,8 @@ The palette below comes directly from `src/styles/shared.css`. I included the na
  
 <details open>
 <summary><h3><strong>Preview Screenshots 🖼️</strong></h3></summary>
- 
 
- 
+
 </details>
  
 <a id="key-features"></a>

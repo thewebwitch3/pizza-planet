@@ -8,15 +8,15 @@
   +----------------------------------------------------------------------------+
 */
 
-export function createMessageBubble(text, role = "bot", tone = "") {
-	const element = document.createElement("div");
-	element.className = `bubble ${role}${tone ? ` ${tone}` : ""}`;
-	element.textContent = text;
-	return element;
+export function createMessageBubble(text, role = 'bot', tone = '') {
+  const element = document.createElement('div');
+  element.className = `bubble ${role}${tone ? ` ${tone}` : ''}`;
+  element.textContent = text;
+  return element;
 }
 
 export default function render() {
-	return `
+  return `
 		<div class="bubble" data-message-bubble hidden>
 		</div>
 	`;

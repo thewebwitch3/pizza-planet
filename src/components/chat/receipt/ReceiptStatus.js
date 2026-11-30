@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="receipt-status" data-receipt-status hidden>
 		</div>
 	`;

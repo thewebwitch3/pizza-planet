@@ -10,8 +10,8 @@
 
 import { MILESTONES } from '../../data/site.js';
 export default function render({ index = '0' } = {}) {
-	const item = MILESTONES[Number(index)] || MILESTONES[0];
-	return `
+  const item = MILESTONES[Number(index)] || MILESTONES[0];
+  return `
 		<li data-story-milestone>
 			<span class="year">
 				${item.year}

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<section class="logo-hero" aria-labelledby="pizza-planet-hero-title">
 			<div class="container logo-hero-inner">
 				<img class="logo-hero-image" src="../public/pizza-planet-logo.png" alt="" width="1320" height="1320">

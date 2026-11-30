@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<aside class="receipt-wrap">
 			<div data-component="src/components/chat/receipt/ReceiptPanel.js">
 			</div>

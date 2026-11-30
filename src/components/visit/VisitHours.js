@@ -8,19 +8,19 @@
   +----------------------------------------------------------------------------+
 */
 
-import { HOURS } from "../../data/site.js";
+import { HOURS } from '../../data/site.js';
 
 export default function render() {
-	const rows = HOURS.map(
-		({ days, hours }) => `
+  const rows = HOURS.map(
+    ({ days, hours }) => `
 				<li>
 					<span>${days}</span>
 					<span>${hours}</span>
 				</li>
-	`,
-	).join("");
+	`
+  ).join('');
 
-	return `
+  return `
 		<section class="hours-card">
 			<h2 class="display">
 				◷ Hours

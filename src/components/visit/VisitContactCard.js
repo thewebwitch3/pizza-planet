@@ -11,7 +11,7 @@
 import { SHOP } from '../../data/site.js';
 
 export default function render() {
-	return `
+  return `
 		<div class="contact-card">
 			<h2 class="display">
 				Call the shop

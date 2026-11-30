@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<h2 id="receipt-heading" class="display">
 			Your Order
 		</h2>

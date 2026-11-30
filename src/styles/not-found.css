@@ -29,7 +29,7 @@
 .not-found__code {
   margin: 0.5rem 0;
   color: var(--pizza-red);
-  font-family: "Alfa Slab One", serif;
+  font-family: 'Alfa Slab One', serif;
   font-size: clamp(5rem, 18vw, 9rem);
   line-height: 1.1;
 }

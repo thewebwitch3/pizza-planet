@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<button class="reset" id="reset" type="button">
 			Start over
 		</button>

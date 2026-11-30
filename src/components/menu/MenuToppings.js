@@ -10,7 +10,7 @@
 
 import { TOPPINGS } from '../../data/menu.js';
 export default function render() {
-	return `
+  return `
 		<section>
 			<h2 class="display section-title">
 				Toppings
@@ -19,11 +19,13 @@ export default function render() {
 				Type as many as you like at the counter, separated by spaces. Just want cheese? Say cheese.
 			</p>
 			<ul class="pill-list">
-				${TOPPINGS.map((item) => `
+				${TOPPINGS.map(
+          (item) => `
 				<li>
 					${item}
 				</li>
-				`).join('')}
+				`
+        ).join('')}
 			</ul>
 		</section>
 	`;

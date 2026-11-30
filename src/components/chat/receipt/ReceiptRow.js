@@ -8,9 +8,9 @@
   +----------------------------------------------------------------------------+
 */
 
-export default function render({ label = "", valueId = "" } = {}) {
-	const id = valueId ? ` id="${valueId}"` : "";
-	return `
+export default function render({ label = '', valueId = '' } = {}) {
+  const id = valueId ? ` id="${valueId}"` : '';
+  return `
 		<div class="receipt-row">
 			<span>
 				${label}

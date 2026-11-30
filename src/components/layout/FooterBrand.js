@@ -10,7 +10,7 @@
 
 import { IMAGES, SHOP } from '../../data/site.js';
 export default function render() {
-	return `
+  return `
 		<div class="footer-brand-block">
 			<div class="footer-brand-lockup">
 				<span class="footer-logo-box">

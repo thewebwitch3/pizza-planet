@@ -10,13 +10,14 @@
 
 import { CRUST_MENU } from '../../data/menu.js';
 export default function render() {
-	return `
+  return `
 		<section>
 			<h2 class="display section-title">
 				Four crusts
 			</h2>
 			<ul class="menu-list">
-				${CRUST_MENU.map((item) => `
+				${CRUST_MENU.map(
+          (item) => `
 				<li>
 					<div>
 						<h3 class="display">
@@ -30,7 +31,8 @@ export default function render() {
 						${item.price}
 					</b>
 				</li>
-				`).join('')}
+				`
+        ).join('')}
 			</ul>
 		</section>
 	`;

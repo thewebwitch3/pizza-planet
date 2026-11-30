@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<main id="main-content" tabindex="-1" data-page="order">
 			<div data-component="src/components/order/OrderHero.js">
 			</div>
@@ -24,7 +24,8 @@ export default function render() {
 }
 
 export async function init() {
-	const { initializeOrderChat } =
-		await import("../controllers/orderChatController.js");
-	initializeOrderChat();
+  const { initializeOrderChat } = await import(
+    '../controllers/orderChatController.js'
+  );
+  initializeOrderChat();
 }

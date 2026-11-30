@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<p class="receipt-foot">
 			THANK YOU · GRAZIE · COME BACK HUNGRY
 		</p>

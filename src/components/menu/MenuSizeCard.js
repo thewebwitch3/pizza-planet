@@ -10,8 +10,8 @@
 
 import { SIZE_MENU } from '../../data/menu.js';
 export default function render({ index = '0' } = {}) {
-	const item = SIZE_MENU[Number(index)] || SIZE_MENU[0];
-	return `
+  const item = SIZE_MENU[Number(index)] || SIZE_MENU[0];
+  return `
 		<article class="menu-card${Number(index) === 1 ? ' featured' : ''}" data-menu-size-card>
 			<h3>
 				${item.name}

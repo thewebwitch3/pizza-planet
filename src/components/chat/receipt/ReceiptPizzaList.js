@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="receipt-section">
 			<div class="receipt-section-label">
 				PIZZAS

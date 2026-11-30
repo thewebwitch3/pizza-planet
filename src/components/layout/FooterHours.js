@@ -10,13 +10,14 @@
 
 import { HOURS } from '../../data/site.js';
 export default function render() {
-	return `
+  return `
 		<div>
 			<h2>
 				Hours
 			</h2>
 			<ul>
-				${HOURS.map((row) => `
+				${HOURS.map(
+          (row) => `
 				<li>
 					<b>
 						${row.days}
@@ -24,7 +25,8 @@ export default function render() {
 					<br>
 					${row.hours}
 				</li>
-				`).join('')}
+				`
+        ).join('')}
 			</ul>
 		</div>
 	`;

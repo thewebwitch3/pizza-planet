@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="composer">
 			<div data-component="src/components/chat/answer/AnswerForm.js">
 			</div>

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<header class="story-head">
 			<div class="container story-grid">
 				<div>

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<button type="button" class="mobile-toggle" aria-label="Open menu" aria-controls="mobile-navigation" aria-expanded="false">
 			☰
 		</button>

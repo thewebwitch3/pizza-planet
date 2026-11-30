@@ -10,13 +10,15 @@
 
 import { NAV_ITEMS } from '../../data/navigation.js';
 export default function render() {
-	return `
+  return `
 		<nav class="nav" aria-label="Primary">
-			${NAV_ITEMS.map((item) => `
+			${NAV_ITEMS.map(
+        (item) => `
 			<a href="${item.to}">
 				${item.label}
 			</a>
-			`).join('')}
+			`
+      ).join('')}
 		</nav>
 	`;
 }

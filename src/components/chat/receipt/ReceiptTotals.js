@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div class="receipt-section">
 			<div data-component="src/components/chat/receipt/ReceiptRow.js" data-label="Subtotal" data-value-id="r-subtotal">
 			</div>

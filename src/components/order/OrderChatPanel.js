@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<section class="chat-card">
 			<div data-component="src/components/order/OrderChatPanelHeader.js">
 			</div>

@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div id="answer-feedback" class="answer-feedback" aria-live="assertive">
 		</div>
 	`;

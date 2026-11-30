@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<section aria-labelledby="receipt-heading">
 			<div data-component="src/components/chat/receipt/ReceiptPaper.js">
 			</div>

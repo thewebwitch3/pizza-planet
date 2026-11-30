@@ -9,7 +9,7 @@
 */
 
 export default function render() {
-	return `
+  return `
 		<div data-component="src/components/chat/receipt/ReceiptRow.js" data-label="Name" data-value-id="r-name">
 		</div>
 		<div data-component="src/components/chat/receipt/ReceiptRow.js" data-label="Method" data-value-id="r-method">
