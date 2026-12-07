@@ -1,4 +1,3 @@
-
 <!--
 File: README.md
 Document Title: Pizza Planet
@@ -13,9 +12,25 @@ Last Updated: December 2026
 
 <h1>Pizza Planet: A Pizza Ordering Chatbot Demo 🍕</h1>
 
-<p><a href="https://github.com/thewebwitch3/pizza-planet/stargazers"><img src="https://img.shields.io/github/stars/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Stars" alt="Stars"></a> <a href="https://github.com/thewebwitch3/pizza-planet/forks"><img src="https://img.shields.io/github/forks/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Forks" alt="Forks"></a> <a href="https://github.com/thewebwitch3/pizza-planet/issues"><img src="https://img.shields.io/github/issues/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Issues" alt="Issues"></a> <a href="https://github.com/thewebwitch3/pizza-planet/commits"><img src="https://img.shields.io/github/last-commit/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Last%20Commit" alt="Last Commit"></a> <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/repo-size/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Repo%20Size" alt="Repo Size"></a> <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/languages/top/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Top%20Language" alt="Top Language"></a> <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/languages/count/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Languages" alt="Languages"></a> <a href="https://github.com/thewebwitch3/pizza-planet/graphs/contributors"><img src="https://img.shields.io/github/contributors/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Contributors" alt="Contributors"></a> <a href="https://github.com/thewebwitch3/pizza-planet/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/m/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Monthly%20Commits" alt="Monthly Commits"></a></p>
+<p>
+  <a href="https://github.com/thewebwitch3/pizza-planet/stargazers"><img src="https://img.shields.io/github/stars/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Stars" alt="Stars"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet/forks"><img src="https://img.shields.io/github/forks/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Forks" alt="Forks"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet/issues"><img src="https://img.shields.io/github/issues/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Issues" alt="Issues"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet/commits"><img src="https://img.shields.io/github/last-commit/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Last%20Commit" alt="Last Commit"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/repo-size/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Repo%20Size" alt="Repo Size"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/languages/top/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Top%20Language" alt="Top Language"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet"><img src="https://img.shields.io/github/languages/count/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Languages" alt="Languages"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet/graphs/contributors"><img src="https://img.shields.io/github/contributors/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Contributors" alt="Contributors"></a>
+  <a href="https://github.com/thewebwitch3/pizza-planet/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/m/thewebwitch3/pizza-planet?style=for-the-badge&amp;label=Monthly%20Commits" alt="Monthly Commits"></a>
+</p>
 
-<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"></p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+</p>
 
 <p><strong>A conversational pizza-ordering application that guides customers through an order one decision at a time while maintaining a live receipt with pizzas, quantities, tax, delivery fees, payment choices, tips, and the final total.</strong></p>
 
@@ -26,35 +41,35 @@ Last Updated: December 2026
 ---
 
 ## Table of Contents 📖
-* [Project Overview 🔎](#project-overview)
-    * [Purpose 🎯](#purpose)
-    * [Design Style and Inspiration 🎨](#design-style-and-inspiration)
-    * [Main Color Palette 🌈](#main-color-palette)
-    * [Preview Screenshots 🖼️](#preview-screenshots)
-* [Key Features ✨](#key-features)
-* [Tech Stack 🛠️](#tech-stack)
-* [Live Demo 🚀](#live-demo)
-* [Installation 📦](#installation)
-    * [Local Use 💻](#local-use)
-    * [GitHub Pages Deployment 🌐](#github-pages-deployment)
-    * [Original Python Version 🐍](#original-python-version)
-* [Usage 🧭](#usage)
-* [Project Structure 🗂️](#project-structure)
-    * [Pages Included 📄](#pages-included)
-    * [Core Files and Architecture 🧩](#core-files-and-architecture)
-    * [File and Folder Structure 🌳](#file-and-folder-structure)
-* [Ordering Model 🧮](#ordering-model)
-* [Customization Guide 🎨](#customization-guide)
-* [Accessibility and Browser Compatibility ♿](#accessibility-and-browser-compatibility)
-* [Repository Relationship 🔗](#repository-relationship)
-* [Project Scope and Limitations 📌](#project-scope-and-limitations)
-* [Possible Future Enhancements 💡](#possible-future-enhancements)
-* [Contributing 🤝](#contributing)
-    * [Reporting Issues 🐛](#reporting-issues)
-    * [Requesting Additions 📝](#requesting-additions)
-* [License 📜](#license)
-* [Important Links 🔗](#important-links)
-* [Attribution ℹ️](#attribution)
+*   [Project Overview 🔎](#project-overview)
+    *   [Purpose 🎯](#purpose)
+    *   [Design Style and Inspiration 🎨](#design-style-and-inspiration)
+    *   [Main Color Palette 🌈](#main-color-palette)
+    *   [Preview Screenshots 🖼️](#preview-screenshots)
+*   [Key Features ✨](#key-features)
+*   [Tech Stack 🛠️](#tech-stack)
+*   [Live Demo 🚀](#live-demo)
+*   [Installation 📦](#installation)
+    *   [Local Use 💻](#local-use)
+    *   [GitHub Pages Deployment 🌐](#github-pages-deployment)
+    *   [Original Python Version 🐍](#original-python-version)
+*   [Usage 🧭](#usage)
+*   [Project Structure 🗂️](#project-structure)
+    *   [Pages Included 📄](#pages-included)
+    *   [Core Files and Architecture 🧩](#core-files-and-architecture)
+    *   [File and Folder Structure 🌳](#file-and-folder-structure)
+*   [Ordering Model 🧮](#ordering-model)
+*   [Customization Guide 🎨](#customization-guide)
+*   [Accessibility and Browser Compatibility ♿](#accessibility-and-browser-compatibility)
+*   [Repository Relationship 🔗](#repository-relationship)
+*   [Project Scope and Limitations 📌](#project-scope-and-limitations)
+*   [Possible Future Enhancements 💡](#possible-future-enhancements)
+*   [Contributing 🤝](#contributing)
+    *   [Reporting Issues 🐛](#reporting-issues)
+    *   [Requesting Additions 📝](#requesting-additions)
+*   [License 📜](#license)
+*   [Important Links 🔗](#important-links)
+*   [Attribution ℹ️️](#attribution)
 
 ---
 
@@ -67,7 +82,7 @@ Last Updated: December 2026
 
 The ordering workflow is complete enough to behave like a small restaurant checkout rather than a scripted demo. A customer can choose pizza size, toppings, crust, quantity, add multiple different pizzas, select carryout or delivery, choose cash or card, enter demo card information, and optionally add a driver tip for delivery. The receipt keeps the customer name, fulfillment method, payment method, itemized pizzas, subtotal, tax, delivery fee, tip, and total visible throughout the process.
 
-The current website also includes separate Menu, Our Story, and Visit pages, plus a branded 404 page. These present the fictional restaurant's menu, history, and contact information. The repository also preserves my original CIS110 console-based Python chatbot in [`original/`](./original/), along with its Visual Studio solution and Python project file. The modern browser application expands that original conversational model without requiring Python at runtime.
+The current website also includes separate Menu, Our Story, and Visit pages, plus a branded 404 page. These present the fictional restaurant’s menu, history, and contact information. The repository also preserves my original CIS110 console-based Python chatbot in [`original/`](./original/), along with its Visual Studio solution and Python project file. The modern browser application expands that original conversational model without requiring Python at runtime.
 
 </details>
 
@@ -104,26 +119,26 @@ On smaller screens, the layout adapts to narrower widths and the navigation chan
 <details open>
 <summary><h3><strong>Main Color Palette 🌈</strong></h3></summary>
 
-The palette below comes directly from `src/styles/shared.css`. I included the named project color tokens and the interface jobs they perform. These are the shared design tokens used by the current project. The brand typeface is Galaxy 1, loaded locally through `src/styles/brand-fonts.css`, while Nunito and Alfa Slab One are requested from Google Fonts.
+The palette below comes directly from `src/styles/shared.css`. I included the named project color tokens and the interface jobs they perform. These are the shared design tokens used by the current project. Each swatch is a local image stored in `docs/swatches/` and matches its CSS hex value. The brand typeface is Galaxy 1, loaded locally through `src/styles/brand-fonts.css`, while Nunito and Alfa Slab One are requested from Google Fonts.
 
-| CSS Token | Hex | Use in the Interface |
-| --- | --- | --- |
-| `--ink-black` | `#11161C` | Main text, outlines, borders, and offset shadows |
-| `--slate-gray` | `#5E6B78` | Secondary text and muted interface copy |
-| `--fog-gray` | `#AEB9C6` | Neutral borders and subdued accents |
-| `--mist-gray` | `#C3CCD6` | Soft neutral separators and backgrounds |
-| `--haze-gray` | `#AEB9C6` | Alternate muted gray accents |
-| `--ice-gray` | `#F4F7FA` | Pale page and section backgrounds |
-| `--pure-white` | `#FFFFFF` | White panels, controls, and foreground surfaces |
-| `--cool-white` | `#F8FAFC` | Light card and section surfaces |
-| `--soft-gray` | `#EEF2F6` | Subtle gray panel and navigation backgrounds |
-| `--brand-hero-gray` | `#DCE3EB` | Muted gray background for branded hero treatments |
-| `--pizza-yellow` | `#FFD166` | Yellow call-to-action buttons and highlighted surfaces |
-| `--pizza-red` | `#D2451F` | Red brand accents, prominent messages, and actions |
-| `--cherry-red` | `#C02739` | Deeper red accents and emphasis |
-| `--herb-green` | `#4F7A3F` | Green success or positive-status accents |
-| `--receipt-shadow-gray` | `#48515B` | Receipt shadow and depth treatments |
-| `--footer-rule-gray` | `#3A434E` | Footer rules and dividers |
+| Swatch | CSS Token | Hex | Use in the Interface |
+| :---: | --- | --- | --- |
+| ![#11161C](./docs/swatches/11161c.png) | `--ink-black` | `#11161C` | Main text, outlines, borders, and offset shadows |
+| ![#5E6B78](./docs/swatches/5e6b78.png) | `--slate-gray` | `#5E6B78` | Secondary text and muted interface copy |
+| ![#AEB9C6](./docs/swatches/aeb9c6.png) | `--fog-gray` | `#AEB9C6` | Neutral borders and subdued accents |
+| ![#C3CCD6](./docs/swatches/c3ccd6.png) | `--mist-gray` | `#C3CCD6` | Soft neutral separators and backgrounds |
+| ![#AEB9C6](./docs/swatches/aeb9c6.png) | `--haze-gray` | `#AEB9C6` | Alternate muted gray accents |
+| ![#F4F7FA](./docs/swatches/f4f7fa.png) | `--ice-gray` | `#F4F7FA` | Pale page and section backgrounds |
+| ![#FFFFFF](./docs/swatches/ffffff.png) | `--pure-white` | `#FFFFFF` | White panels, controls, and foreground surfaces |
+| ![#F8FAFC](./docs/swatches/f8fafc.png) | `--cool-white` | `#F8FAFC` | Light card and section surfaces |
+| ![#EEF2F6](./docs/swatches/eef2f6.png) | `--soft-gray` | `#EEF2F6` | Subtle gray panel and navigation backgrounds |
+| ![#DCE3EB](./docs/swatches/dce3eb.png) | `--brand-hero-gray` | `#DCE3EB` | Muted gray background for branded hero treatments |
+| ![#FFD166](./docs/swatches/ffd166.png) | `--pizza-yellow` | `#FFD166` | Yellow call-to-action buttons and highlighted surfaces |
+| ![#D2451F](./docs/swatches/d2451f.png) | `--pizza-red` | `#D2451F` | Red brand accents, prominent messages, and actions |
+| ![#C02739](./docs/swatches/c02739.png) | `--cherry-red` | `#C02739` | Deeper red accents and emphasis |
+| ![#4F7A3F](./docs/swatches/4f7a3f.png) | `--herb-green` | `#4F7A3F` | Green success or positive-status accents |
+| ![#48515B](./docs/swatches/48515b.png) | `--receipt-shadow-gray` | `#48515B` | Receipt shadow and depth treatments |
+| ![#3A434E](./docs/swatches/3a434e.png) | `--footer-rule-gray` | `#3A434E` | Footer rules and dividers |
 
 </details>
 
@@ -206,12 +221,7 @@ Pizza Planet is a static browser project, so it does not require a backend, data
 
 1. Clone or download the repository.
 2. Keep `index.html`, `404.html`, `pages/`, `public/`, and `src/` in their existing relative locations.
-3. Serve the repository root with a local HTTP server.
-
-```bash
-python -m http.server 8000
-```
-
+3. Serve the repository root with a local HTTP server (for example, `python -m http.server 8000`).
 4. Open `http://localhost:8000/` in a modern browser.
 5. Test the complete order path, including multiple pizzas, carryout and delivery, cash and demo card, invalid input, tips, reset behavior, and mobile layout before publishing changes.
 
@@ -222,9 +232,7 @@ python -m http.server 8000
 <details open>
 <summary><h3><strong>GitHub Pages Deployment 🌐</strong></h3></summary>
 
-The current application is compatible with GitHub Pages because its ordering logic runs entirely in the browser. Keep `index.html` at the repository root and preserve the relative asset paths, then publish from **Settings → Pages → Deploy from a branch → main → / (root)**. The root page redirects visitors to `pages/order.html`.
-
-The website uses relative paths for internal navigation, scripts, styles, and assets, so changing the GitHub account or hosting subpath does not require changing the normal website pages. The repository-specific README badges, public demo URL, and shared cross-repository workflow references still require explicit repository identifiers. If the account or repository is renamed, update those references and confirm the Pages deployment URL.
+The current application is compatible with GitHub Pages because its ordering logic runs entirely in the browser. Keep `index.html` at the repository root and preserve the relative asset paths, then publish from **Settings → Pages → Deploy from a branch → main → / (root)**. The root page redirects visitors to `pages/order.html`. The website uses relative paths for internal navigation, scripts, styles, and assets, so changing the GitHub account or hosting subpath does not require changing the normal website pages. The repository-specific README badges, public demo URL, and shared cross-repository workflow references still require explicit repository identifiers. If the account or repository is renamed, update those references and confirm the Pages deployment URL.
 
 </details>
 
@@ -239,7 +247,7 @@ The original console application is preserved for historical comparison, rather 
 python original/CIS110_Pizza_Ordering_Chatbot.py
 ```
 
-The original version prompts for name, size, flavor, crust, quantity, and fulfillment; calculates tax and delivery; applies the future-order coupon eligibility rule; and runs a three-minute countdown. Its medium pizza price is $14.99 rather than the browser version's $13.99. The historical implementation retains its original limitations, including a faulty blank-crust retry expression. Enter a nonblank crust value when trying the original version.
+The original version prompts for name, size, flavor, crust, quantity, and fulfillment; calculates tax and delivery; applies the future-order coupon eligibility rule; and runs a three-minute countdown. Its medium pizza price is $14.99 rather than the browser version’s $13.99. The historical implementation retains its original limitations, including a faulty blank-crust retry expression. Enter a nonblank crust value when trying the original version.
 
 </details>
 
@@ -248,9 +256,7 @@ The original version prompts for name, size, flavor, crust, quantity, and fulfil
 <details open>
 <summary><h2><strong>Usage 🧭</strong></h2></summary>
 
-I start on the Order page, enter a customer name, and answer Alex's questions about size, toppings, crust, and quantity using the answer field or suggested choices. I can add more pizzas to the same ticket, choose carryout or delivery, and select cash or the demo-card flow. For a fictional card order, I can use the suggested test values `4242 4242 4242 4242`, `08/29`, and `123`. Delivery orders offer a driver tip, while carryout skips that step. The receipt updates as pizzas and checkout choices are committed.
-
-After a brief simulated countdown, the chatbot shows confirmation, an estimated pickup or delivery time, and any earned coupon. I can place another order or restart to clear the current state. The other navigation links lead to the menu, fictional history, and visit information.
+I start on the Order page, enter a customer name, and answer Alex’s questions about size, toppings, crust, and quantity using the answer field or suggested choices. I can add more pizzas to the same ticket, choose carryout or delivery, and select cash or the demo-card flow. For a fictional card order, I can use the suggested test values `4242 4242 4242 4242`, `08/29`, and `123`. Delivery orders offer a driver tip, while carryout skips that step. The receipt updates as pizzas and checkout choices are committed. After a brief simulated countdown, the chatbot shows confirmation, an estimated pickup or delivery time, and any earned coupon. I can place another order or restart to clear the current state. The other navigation links lead to the menu, fictional history, and visit information.
 
 </details>
 
@@ -334,6 +340,23 @@ pizza-planet/
 │   └── workflows/
 │       ├── format-check.yml
 │       └── format.yml
+├── docs/
+│   └── swatches/
+│       ├── 11161c.png
+│       ├── 3a434e.png
+│       ├── 48515b.png
+│       ├── 4f7a3f.png
+│       ├── 5e6b78.png
+│       ├── aeb9c6.png
+│       ├── c02739.png
+│       ├── c3ccd6.png
+│       ├── d2451f.png
+│       ├── dce3eb.png
+│       ├── eef2f6.png
+│       ├── f4f7fa.png
+│       ├── f8fafc.png
+│       ├── ffd166.png
+│       └── ffffff.png
 ├── original/
 │   ├── .gitignore
 │   ├── CIS110 Pizza Ordering Chatbot.pyproj
@@ -523,9 +546,7 @@ The [`original/`](./original/) directory preserves the initial CIS110 Python imp
 <details open>
 <summary><h2><strong>Project Scope and Limitations 📌</strong></h2></summary>
 
-Pizza Planet is a **fictional portfolio demonstration**. The restaurant, street address, phone number, hours, and history are presentation content, not a real operating business. No orders reach a kitchen, no payment is charged, and simulated order updates do not reflect real preparation or delivery. Visitors should not enter real card details or sensitive personal information. Order state is held in browser memory and is not a persistent cart.
-
-The original Python version is preserved as historical coursework, not as the production ordering engine. The locally bundled Galaxy 1 font and images still require independent provenance and redistribution-rights verification before public publication. See [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for the identified font metadata and outstanding clearance questions.
+Pizza Planet is a **fictional portfolio demonstration**. The restaurant, street address, phone number, hours, and history are presentation content, not a real operating business. No orders reach a kitchen, no payment is charged, and simulated order updates do not reflect real preparation or delivery. Visitors should not enter real card details or sensitive personal information. Order state is held in browser memory and is not a persistent cart. The original Python version is preserved as historical coursework, not as the production ordering engine. The locally bundled Galaxy 1 font and images still require independent provenance and redistribution-rights verification before public publication. See [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for the identified font metadata and outstanding clearance questions.
 
 </details>
 
@@ -536,8 +557,7 @@ The original Python version is preserved as historical coursework, not as the pr
 <details open>
 <summary><h2><strong>Possible Future Enhancements 💡</strong></h2></summary>
 
-- Align the displayed pan and deep-dish crust surcharges with checkout.
-- Add a complete menu and cart model for toppings, sides, drinks, and their price modifiers.
+- Align the displayed pan and deep-dish crust surcharges with checkout, then add a real menu/cart model for toppings, sides, drinks, and their price modifiers.
 - Add persistent carts and automated tests for validation and pricing branches.
 - Add an authenticated backend and compliant payment processing if I ever turn the demonstration into a real service.
 - Add verified screenshots once I have captured the finished pages.
@@ -626,6 +646,6 @@ I retain ownership of my original project contributions only. Externally loaded 
 
 ***Made with ❤️ and a bit of 🪄.***
 
-**©️ 2026 Alysha Pursley. All Rights Reserved.**
+**©️ 2026 Alysha Pursley, The Web Witch. All Rights Reserved.**
 
 </div>
