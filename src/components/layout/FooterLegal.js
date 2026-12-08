@@ -11,7 +11,8 @@
 export default function render() {
   return `
 		<div class="legal">
-			Demo site — no real orders, kitchen, or payments. Card fields are for demonstration only.
+			Demo site — no real orders, kitchen, or payments. Card fields are for demonstration only. ·
+			<a href="../docs/">Developer documentation ↗</a>
 		</div>
 	`;
 }
