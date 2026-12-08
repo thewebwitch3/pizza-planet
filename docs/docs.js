@@ -1,4 +1,12 @@
-/* Pizza Planet | Independent documentation interactions | Alysha Pursley, 2026 */
+/*
+  +----------------------------------------------------------------------------+
+  | Pizza Planet Ordering Chatbot                                              |
+  | Purpose: Handles documentation navigation and interactions.                |
+  | Author: Alysha Pursley                                                     |
+  | Copyright (c) 2026 Alysha Pursley.                                         |
+  | Rights: Proprietary; see LICENSE                                           |
+  +----------------------------------------------------------------------------+
+*/
 'use strict';
 document.documentElement.classList.add('js');
 const $ = (selector) => document.querySelector(selector);
@@ -9,6 +17,27 @@ const navLinks = $$('[data-nav]');
 const menu = $('#docs-nav');
 const toggle = $('#nav-toggle');
 const header = $('.site-header');
+
+// The primary website menu follows the same behavior as the ordering site.
+const siteToggle = $('.site-header .mobile-toggle');
+const siteMenu = $('#mobile-navigation');
+function setSiteMenu(open, restoreFocus = false) {
+  siteMenu.classList.toggle('open', open);
+  siteToggle.setAttribute('aria-expanded', String(open));
+  siteToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  siteToggle.textContent = open ? '✕' : '☰';
+  if (restoreFocus) siteToggle.focus();
+}
+siteToggle.addEventListener('click', () => setSiteMenu(!siteMenu.classList.contains('open')));
+siteMenu.addEventListener('click', (event) => {
+  if (event.target.closest('a')) setSiteMenu(false);
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && siteMenu.classList.contains('open')) setSiteMenu(false, true);
+});
+const desktop = window.matchMedia('(min-width: 1024px)');
+desktop.addEventListener('change', (event) => { if (event.matches) setSiteMenu(false); });
+
 // Use the CSS breakpoint values for header height; no inline styles are needed under the page CSP.
 function openMenu(open) {
   menu.classList.toggle('open', open);
@@ -50,7 +79,18 @@ function revealTarget() {
   if (section.hidden) { search.value = ''; applySearch(); section.scrollIntoView(); }
   setCurrent(id);
 }
-navLinks.forEach((link) => link.addEventListener('click', () => { setCurrent(link.dataset.nav); openMenu(false); }));
+navLinks.forEach((link) => link.addEventListener('click', () => {
+  setCurrent(link.dataset.nav);
+  openMenu(false);
+  const target = document.getElementById(link.dataset.nav);
+  if (target) target.focus({ preventScroll: true });
+}));
+menu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menu.classList.contains('open') && toggle.offsetParent !== null) {
+    openMenu(false);
+    toggle.focus();
+  }
+});
 window.addEventListener('hashchange', revealTarget);
 let scrollPending = false;
 function updateCurrent() {
