@@ -23,7 +23,7 @@
 <div class="hero-inner">
 <div>
 <div class="tag">DEVELOPER DOCUMENTATION · 2026</div>
-<h1>Behind the<br>Counter<span>.</span></h1>
+<h1>Behind the<br> <span>Counter.</span></h1>
 <p>Pull up a stool. Explore the ingredients, recipes, and engineering behind Pizza Planet’s conversational ordering experience.</p>
 <div class="hero-actions"><a class="button" href="#getting-started">Get started ↓</a><a class="button secondary" href="../pages/order.html">Open live demo ↗</a></div></div>
 <div class="hero-ticket" aria-hidden="true"><span class="ticket-top">PIZZA PLANET / ORDER UP!</span>
@@ -241,7 +241,7 @@
 <tr><th scope=row><code>tip</code></th><td>Optional driver tip; starts at zero.</td></tr>
 <tr><th scope=row><code>couponEarned</code>, <code>orderStatus</code>, <code>complete</code></th><td>Completion state and simulated status.</td></tr></tbody></table></div>
 <h3>State behavior</h3>
-<p>Accepted answers update state before refreshing prompts and the receipt. A rejection does not advance the step. Reset creates a new order rather than mutating an old ticket. The countdown is simulated (five 250 ms delays), not a real preparation timer.</p></div>
+<p>Accepted answers update state before refreshing prompts and the receipt. A rejection does not advance the step. Reset creates a new order rather than mutating an old ticket. The countdown is simulated (five 250 ms delays), not a real preparation timer. Restarting invalidates pending completion messages.</p></div>
 <div class="section-end"><a href="#top">Back to top ↑</a></div>
 </section>
 <section class="doc-section" id="pricing" data-doc-section tabindex="-1">
@@ -317,9 +317,9 @@
 <tr><th scope=row>CVV</th><td>Three or four digits, fictional only.</td></tr>
 <tr><th scope=row>Tip</th><td>Nonnegative dollar amount up to $200 inclusive, at most two decimals; optional leading dollar sign.</td></tr></tbody></table></div>
 <h3>Error handling</h3>
-<p>Validation returns a success value or an error message. The controller echoes the rejected answer, shows the error in the conversation and feedback region, marks the field invalid, and keeps the same step. Valid answers clear error state.</p>
+<p>Validation returns a success value or an error message. The controller echoes ordinary rejected answers (but hides demo-card input), shows the error in the conversation and feedback region, marks the field invalid, and keeps the same step. Valid answers clear error state.</p>
 <aside class="note"><strong>Privacy and demo data</strong>
-<p>Accepted card numbers are masked in the chat and reduced to their last four digits in order state; accepted CVV is masked. The accepted expiration appears in the transcript. Rejected inputs may be echoed as entered. Do not enter real card numbers, addresses or personal details.</p>
+<p>Accepted card numbers are masked in the chat and reduced to their last four digits in order state; accepted CVV is masked. Expiration and rejected demo-card inputs are hidden in the transcript. Do not enter real card numbers, addresses or personal details.</p>
 </aside></div>
 <div class="section-end"><a href="#top">Back to top ↑</a></div>
 </section>
@@ -666,16 +666,15 @@
 <li>Fictional restaurant content; no real ordering, kitchen, delivery or payment processing.</li>
 <li>Order state is held in browser memory, with no account, database or persistent cart.</li>
 <li>The menu includes sides, drinks and sweets not supported by the ordering chatbot.</li>
-<li>Pan and deep-dish crust surcharges are displayed but not included in checkout.</li>
-<li>Card checks validate formatting, not real payment eligibility or card authenticity. Rejected values may be visible in the transcript.</li>
-<li>Reset during the simulated completion countdown can leave delayed messages from the prior order because the countdown is not cancelled by reset.</li>
+<li>Pan and deep-dish crust surcharges are labeled illustrative and are not included in checkout.</li>
+<li>Card checks validate formatting, not real payment eligibility or card authenticity. Demo-card fields are masked and rejected values are not echoed.</li>
 <li>Locally bundled brand font and image provenance require independent rights verification before public distribution.</li></ul>
 <h3>Future enhancements</h3>
 <ul>
 <li>Reconcile menu surcharges with the checkout pricing model.</li>
 <li>Support configurable toppings, sides, drinks and associated prices.</li>
 <li>Introduce automated tests for pricing, validation, state branches and countdown reset behavior.</li>
-<li>Improve demo-card error redaction and complete a keyboard and screen-reader review.</li>
+<li>Complete a keyboard and screen-reader review.</li>
 <li>Consider persistent carts or a real compliant backend only if the scope changes beyond a portfolio demonstration.</li></ul></div>
 <div class="section-end"><a href="#top">Back to top ↑</a></div>
 </section>
