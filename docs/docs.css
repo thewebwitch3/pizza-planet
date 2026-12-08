@@ -1,4 +1,12 @@
-/* Pizza Planet | Independent documentation stylesheet | Alysha Pursley, 2026 */
+/*
+  +----------------------------------------------------------------------------+
+  | Pizza Planet Ordering Chatbot                                              |
+  | Purpose: Styles the standalone developer documentation page.               |
+  | Author: Alysha Pursley                                                     |
+  | Copyright (c) 2026 Alysha Pursley.                                         |
+  | Rights: Proprietary; see LICENSE                                           |
+  +----------------------------------------------------------------------------+
+*/
 @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito:wght@400;600;700;800;900&display=swap');
 :root {
   --ink-black: #11161c;
@@ -18,7 +26,7 @@
   --receipt-shadow-gray: #48515b;
   --footer-rule-gray: #3a434e;
   --shadow: 4px 4px 0 var(--ink-black);
-  --header-height: 90px;
+  --header-height: 91px;
 }
 * {
   box-sizing: border-box;
@@ -105,69 +113,191 @@ img {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 40;
   background: var(--cool-white);
   border-bottom: 3px solid var(--ink-black);
 }
+
 .header-inner {
-  max-width: 1440px;
+  /* Header branding sits near the viewport edge instead of inheriting the narrow page-content gutter. */
+  width: 100%;
   margin: auto;
+  max-width: none;
+  padding-inline: clamp(1rem, 2vw, 1.75rem);
   min-height: 76px;
-  padding: 8px clamp(16px,3vw,44px);
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 1.25rem;
 }
+
 .brand {
   display: flex;
   align-items: center;
-  gap: 8px;
-  text-decoration: none;
+  gap: 0.35rem;
+  min-width: 0;
   flex-shrink: 0;
 }
-.brand img {
-  width: 58px;
-  height: 58px;
+
+.brand-logo {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
   object-fit: contain;
+  object-position: center;
 }
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
 .brand-name {
   display: block;
-  font-family: 'Alfa Slab One',Georgia,serif;
-  font-size: 1.35rem;
-  line-height: 1.05;
+  color: var(--ink-black);
+  line-height: 1;
 }
+
 .brand-tag {
-  font-size: .64rem;
-  font-weight: 900;
-  letter-spacing: .13em;
-  display: block;
-  margin-top: 5px;
+  margin: 0.55rem 0 0;
   color: var(--slate-gray);
-}
-.site-nav {
-  display: flex;
-  gap: 5px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-.site-nav a {
+  font-size: 0.68rem;
   font-weight: 800;
-  text-decoration: none;
-  padding: 7px 12px;
-  border: 2px solid transparent;
-  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   white-space: nowrap;
 }
-.site-nav a[aria-current] {
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.nav a:hover {
+  background: var(--soft-gray);
+}
+
+.nav a.active {
   background: var(--pizza-yellow);
-  border-color: var(--ink-black);
-  box-shadow: 2px 2px 0 var(--ink-black);
 }
+
+.phone {
+  min-height: 44px;
+  align-items: center;
+  border: 3px solid var(--ink-black);
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  background: var(--pure-white);
+  font-weight: 800;
+  box-shadow: 3px 3px 0 var(--ink-black);
+}
+
 .checker {
-  height: 16px;
-  background: conic-gradient(var(--ink-black) 25%,var(--pure-white) 0 50%,var(--ink-black) 0 75%,var(--pure-white) 0) 0 0/16px 16px;
+  height: 12px;
+  background-image: repeating-conic-gradient(
+    var(--ink-black) 0 25%,
+    var(--cool-white) 0 50%
+  );
+  background-size: 20px 20px;
 }
+
+.mobile-toggle {
+  display: none;
+  margin-left: auto;
+  width: 44px;
+  height: 44px;
+  border: 3px solid var(--ink-black);
+  border-radius: 12px;
+  background: var(--pure-white);
+  font-size: 20px;
+}
+
+.mobile-nav {
+  display: none;
+  padding: 1rem;
+  border-top: 3px solid var(--ink-black);
+  background: var(--soft-gray);
+}
+
+.mobile-nav.open {
+  position: absolute;
+  inset-inline: 0;
+  top: 100%;
+  max-height: calc(100dvh - var(--header-height));
+  overflow-y: auto;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.mobile-nav a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  border: 3px solid var(--ink-black);
+  border-radius: 12px;
+  background: var(--pure-white);
+  font-weight: 800;
+}
+
+.mobile-nav a.active {
+  background: var(--pizza-yellow);
+}
+
+.site-header a {
+  color: var(--ink-black);
+  text-decoration: none;
+}
+.site-header {
+  line-height: normal;
+}
+@font-face {
+  font-family: 'PizzaPlanetName';
+  src: url('../public/fonts/brand-name.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.brand-name {
+  font-family: 'PizzaPlanetName', Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  font-size: clamp(1.15rem, 2vw, 1.75rem);
+  line-height: 1.05;
+}
+@media (max-width: 1023px) {
+  .site-header .nav, .site-header .phone { display: none; }
+  .js .site-header .mobile-toggle { display: block; }
+  html:not(.js) .site-header { position: static; }
+  html:not(.js) .site-header .nav { display: flex; flex-wrap: wrap; }
+  html:not(.js) .site-header .header-inner { flex-wrap: wrap; }
+}
+@media (min-width: 1024px) {
+  .header-inner { gap: clamp(0.55rem, 1.5vw, 2rem); }
+  .site-header .nav { gap: 0.1rem; }
+  .site-header .nav a { padding: 0.5rem clamp(0.42rem, 0.9vw, 0.85rem); white-space: nowrap; }
+  .site-header .phone { display: inline-flex; padding: 0.5rem clamp(0.55rem, 0.9vw, 0.9rem); font-size: clamp(0.78rem, 1.25vw, 1rem); white-space: nowrap; }
+  .site-header .mobile-toggle, .site-header .mobile-nav { display: none !important; }
+}
+@media (max-width: 600px) {
+  :root { --header-height: 87px; }
+  .header-inner { min-height: 72px; padding-inline: 1rem; }
+  .brand-logo { width: 52px; height: 52px; }
+  .brand-name { font-size: clamp(1.05rem, 4.8vw, 1.45rem); }
+  .brand-tag { margin-top: 0.5rem; max-width: 11rem; font-size: 0.58rem; line-height: 1.35; white-space: normal; }
+}
+
 .hero {
   background: var(--cherry-red);
   border-bottom: 3px solid var(--ink-black);
@@ -935,31 +1065,6 @@ tbody th a {
   }
 }
 @media(max-width:760px) {
-  :root {
-    --header-height: 126px;
-  }
-  .header-inner {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 3px;
-    padding: 5px 10px 7px;
-  }
-  .brand img {
-    width: 43px;
-    height: 43px;
-  }
-  .brand-name {
-    font-size: 1.13rem;
-  }
-  .site-nav {
-    justify-content: center;
-    gap: 0;
-    width: 100%;
-  }
-  .site-nav a {
-    font-size: .85rem;
-    padding: 4px 8px;
-  }
   .hero-inner {
     width: calc(100% - 32px);
     grid-template-columns: 1fr;
@@ -1039,9 +1144,6 @@ tbody th a {
 @media(max-width:380px) {
   .cards {
     grid-template-columns: 1fr;
-  }
-  .site-nav a {
-    padding: 4px 5px;
   }
   .pizza-line {
     grid-template-columns: minmax(0,1fr) 62px auto;
