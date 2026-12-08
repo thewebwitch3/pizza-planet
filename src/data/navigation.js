@@ -13,4 +13,6 @@ export const NAV_ITEMS = [
   { to: 'menu.html', label: 'Menu' },
   { to: 'story.html', label: 'Our Story' },
   { to: 'visit.html', label: 'Visit' },
+  { to: '../docs/', label: 'Docs' },
+  { to: '../404.html', label: '404 Page' },
 ];
