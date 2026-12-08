@@ -101,7 +101,7 @@ function calculateTotals(subtotal, delivery, tip) {
   const fee = delivery ? DELIVERY : 0;
   const cost = round(subtotal + fee);
   const total = round(cost + tax + tip);
-  return { subtotal, tax, fee, 'tip-total': tip, cost, total }; 
+  return { subtotal, tax, fee, 'tip-total': tip, cost, total };
 }
 const lines = $('#pizza-lines');
 let nextId = 0;
