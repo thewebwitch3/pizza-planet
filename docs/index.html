@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Alysha Pursley">
+  <meta name="description" content="Developer documentation for the Pizza Planet GitHub Pages ordering demo.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Behind the Counter | Pizza Planet</title>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to documentation</a>
+  <header class="site-header">
+    <div class="header-inner"><a class="brand" href="../pages/order.html"><img src="../public/pizza-planet-logo.png" alt="" width="62" height="62"><span><span class="brand-name">Pizza Planet</span><span class="brand-tag">OUT OF THIS WORLD</span></span></a>
+    <nav class="site-nav" aria-label="Website"><a href="../pages/order.html">Order</a><a href="../pages/menu.html">Menu</a><a href="../pages/story.html">Our Story</a><a href="../pages/visit.html">Visit</a><a href="./" aria-current="page">Docs</a></nav></div>
+    <div class="checker" aria-hidden="true"></div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <div class="hero">
+<div class="hero-inner">
+<div>
+<div class="tag">DEVELOPER DOCUMENTATION · 2026</div>
+<h1>Behind the<br>Counter<span>.</span></h1>
+<p>Pull up a stool. Explore the ingredients, recipes, and engineering behind Pizza Planet’s conversational ordering experience.</p>
+<div class="hero-actions"><a class="button" href="#getting-started">Get started ↓</a><a class="button secondary" href="../pages/order.html">Open live demo ↗</a></div></div>
+<div class="hero-ticket" aria-hidden="true"><span class="ticket-top">PIZZA PLANET / ORDER UP!</span>
+<div class="ticket-number">DOC<span>01</span></div>
+<div class="ticket-line"><span>HTML</span><span>✓</span></div>
+<div class="ticket-line"><span>CSS</span><span>✓</span></div>
+<div class="ticket-line"><span>JAVASCRIPT</span><span>✓</span></div>
+<div class="ticket-line"><span>STATIC HOSTING</span><span>✓</span></div>
+<div class="ticket-bottom">FRESHLY DOCUMENTED</div></div></div></div>
+    <div class="docs-layout">
+      <aside class="sidebar" aria-label="Documentation navigation">
+<div class="sidebar-header">
+<div><span class="kicker">Explore</span>
+<h2>The docs menu</h2></div><button id="nav-toggle" type="button" aria-controls="docs-nav" aria-expanded="false">Menu</button></div>
+<div class="search-box"><label for="docs-search">Search documentation</label>
+<div class="search-row"><input id="docs-search" type="search" placeholder="Try pricing, validation…" autocomplete="off"><button type="button" id="clear-search" aria-label="Clear search">×</button></div>
+<p id="search-status" role="status" aria-live="polite">14 sections</p></div>
+<nav id="docs-nav" aria-label="Documentation sections">
+<div class="nav-group">
+<h3>The counter</h3>
+<ul>
+<li><a href="#overview" data-nav="overview"><span class="nav-index">01</span>Project overview</a></li>
+<li><a href="#getting-started" data-nav="getting-started"><span class="nav-index">02</span>Fire up the oven</a></li>
+<li><a href="#pages" data-nav="pages"><span class="nav-index">03</span>Explore the site</a></li></ul></div>
+<div class="nav-group">
+<h3>Inside the kitchen</h3>
+<ul>
+<li><a href="#tech-stack" data-nav="tech-stack"><span class="nav-index">04</span>The ingredients</a></li>
+<li><a href="#architecture" data-nav="architecture"><span class="nav-index">05</span>Inside the kitchen</a></li>
+<li><a href="#ordering-flow" data-nav="ordering-flow"><span class="nav-index">06</span>The recipe</a></li>
+<li><a href="#pricing" data-nav="pricing"><span class="nav-index">07</span>The receipt</a></li>
+<li><a href="#validation" data-nav="validation"><span class="nav-index">08</span>Quality control</a></li></ul></div>
+<div class="nav-group">
+<h3>House style</h3>
+<ul>
+<li><a href="#design" data-nav="design"><span class="nav-index">09</span>House style</a></li>
+<li><a href="#structure" data-nav="structure"><span class="nav-index">10</span>The pantry</a></li></ul></div>
+<div class="nav-group">
+<h3>Service notes</h3>
+<ul>
+<li><a href="#deployment" data-nav="deployment"><span class="nav-index">11</span>Ready for delivery</a></li>
+<li><a href="#testing" data-nav="testing"><span class="nav-index">12</span>Testing &amp; accessibility</a></li>
+<li><a href="#limitations" data-nav="limitations"><span class="nav-index">13</span>Still in the oven</a></li>
+<li><a href="#license" data-nav="license"><span class="nav-index">14</span>The fine print</a></li></ul></div></nav>
+</aside>
+      <article class="docs-content" aria-label="Developer documentation">
+<noscript>
+<p class="note">Documentation remains readable without JavaScript. Search, copy and the pricing calculator require JavaScript.</p></noscript>
+<div id="no-results" hidden class="note"><strong>No matching sections.</strong>
+<p>Try a different search term or clear the search.</p></div>
+<section class="doc-section" id="overview" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">01 / The counter</div>
+<h2>Project overview</h2>
+<p class="lede">A conversational ordering experience, one decision at a time.</p></header>
+<div class="section-body">
+<p>Pizza Planet is a fictional neighborhood pizzeria and a browser-based portfolio demonstration. Alex, the virtual ordering assistant, replaces a long checkout form with a sequence of short questions. As customers configure pizzas and choose how to receive and pay for their order, a live receipt reflects the committed items and checkout totals.</p>
+<p>The purpose is to make dependent decisions easier to understand while demonstrating modular JavaScript, state management, input validation, conditional interaction, responsive design and transparent calculations. The restaurant's surrounding pages give the ordering experience a coherent setting.</p>
+<div class="cards">
+<div class="mini-card"><span class="card-no">01</span>
+<h3>Guided conversation</h3>
+<p>One question at a time, with suggested answers and feedback.</p></div>
+<div class="mini-card"><span class="card-no">02</span>
+<h3>Live ticket</h3>
+<p>Itemized pizza lines, fulfillment, payment and calculated totals.</p></div>
+<div class="mini-card"><span class="card-no">03</span>
+<h3>Static website</h3>
+<p>Native browser modules; no installation or server-side order engine.</p></div></div>
+<aside class="note"><strong>A portfolio demonstration</strong>
+<p>No real restaurant, orders, charges, or deliveries. Use fictional names and card details only.</p>
+</aside></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="getting-started" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">02 / The counter</div>
+<h2>Fire up the oven</h2>
+<p class="lede">Run the live website locally without a build system.</p></header>
+<div class="section-body">
+<ol class="ticket-list">
+<li><strong>Open the project folder.</strong>
+<p>Download or clone this Pizza Planet repository. Open the folder containing <code>index.html</code>.</p></li>
+<li><strong>Start a local web server.</strong>
+<p>With Python 3 installed, use the built-in static server. Python is only a convenient local server; the website itself runs in JavaScript.</p>
+<div class="code-block">
+<div class="code-head"><span>shell</span><button type="button" class="copy" data-copy-code>Copy</button></div><pre><code>python -m http.server 8000</code></pre></div></li>
+<li><strong>Open the counter.</strong>
+<p>Navigate to <a href="http://localhost:8000/">http://localhost:8000/</a>. The root redirects to the Order page. Open <code>/docs/</code> on the same local server for this guide.</p></li>
+<li><strong>Stop the server.</strong>
+<p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> in the terminal when finished.</p></li></ol>
+<aside class="note"><strong>Why not file://?</strong>
+<p>The application loads native ES modules. Serve files over HTTP rather than opening an HTML file directly. No npm install, build command, database or API key is required.</p>
+</aside></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="pages" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">03 / The counter</div>
+<h2>Explore the site</h2>
+<p class="lede">Five website experiences plus this documentation.</p></header>
+<div class="section-body">
+<div class="table-scroll" tabindex="0" role="region" aria-label="Page table">
+<table>
+<thead>
+<tr><th scope="col">Page</th><th scope="col">What you can do</th></tr></thead>
+<tbody>
+<tr><th scope=row><a href="../pages/order.html">Order</a></th><td>Build one or more pizzas with Alex, see the receipt and simulate checkout.</td></tr>
+<tr><th scope=row><a href="../pages/menu.html">Menu</a></th><td>Explore pizza sizes, crusts, toppings, sides, drinks and sweets. Not all displayed items are orderable.</td></tr>
+<tr><th scope=row><a href="../pages/story.html">Our Story</a></th><td>Read the fictional restaurant timeline and view its imagery.</td></tr>
+<tr><th scope=row><a href="../pages/visit.html">Visit</a></th><td>See the fictional contact details, hours and location information.</td></tr>
+<tr><th scope=row><a href="../404.html">404</a></th><td>View the branded missing-page experience and return to ordering.</td></tr>
+<tr><th scope=row><a href="#overview">Behind the Counter</a></th><td>Read the documentation for the GitHub Pages website.</td></tr></tbody></table></div></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="tech-stack" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">04 / Inside the kitchen</div>
+<h2>The ingredients</h2>
+<p class="lede">Technologies that power the deployed website.</p></header>
+<div class="section-body">
+<div class="table-scroll" tabindex="0" role="region" aria-label="Technology table">
+<table>
+<thead>
+<tr><th scope="col">Technology</th><th scope="col">Role</th></tr></thead>
+<tbody>
+<tr><th scope=row>HTML5</th><td>Page entry documents, semantic structure, metadata and native controls.</td></tr>
+<tr><th scope=row>CSS3</th><td>Global design tokens, responsive page layouts, component styles and focus treatments.</td></tr>
+<tr><th scope=row>JavaScript (ES modules)</th><td>Shared rendering, dynamic imports, order state, validation, pricing and receipt updates.</td></tr>
+<tr><th scope=row>GitHub Pages</th><td>Static hosting from the repository; no separate live deployment.</td></tr>
+<tr><th scope=row>Google Fonts</th><td>Nunito and Alfa Slab One are requested at runtime; system fallbacks remain available.</td></tr>
+<tr><th scope=row>Local brand typeface</th><td>The website loads a bundled brand typeface through a CSS alias. See licensing notes.</td></tr>
+<tr><th scope=row>GitHub Actions</th><td>Existing formatting and pull-request formatting checks; not a runtime dependency.</td></tr></tbody></table></div>
+<aside class="note"><strong>No application framework</strong>
+<p>The live project is plain HTML, CSS and JavaScript. There is no package installation, server-side application or external payment service.</p>
+</aside></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="architecture" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">05 / Inside the kitchen</div>
+<h2>Inside the kitchen</h2>
+<p class="lede">How the deployed website turns an HTML entry point into a working interface.</p></header>
+<div class="section-body">
+<p>Each main page supplies a page identifier. The shared application starts, chooses the page renderer, inserts the header, page and footer, and resolves nested component placeholders. Component initializers run after the nested markup is rendered. The standalone 404 document does not rely on that renderer.</p>
+<div class="diagram" aria-label="Expandable application architecture">
+<details class="flow-step">
+<summary>01 · HTML entry document</summary>
+<div>The selected page loads its styles and JavaScript entry module. Its page identifier tells the application which renderer to select.</div></details>
+<div class="connector" aria-hidden="true">↓</div>
+<details class="flow-step">
+<summary>02 · Shared application shell</summary>
+<div>The renderer creates the shared header, main region and footer, then dynamically imports the requested page and its nested components.</div></details>
+<div class="connector" aria-hidden="true">↓</div>
+<details class="flow-step">
+<summary>03 · Page and interface components</summary>
+<div>Page renderers compose smaller components for navigation, content, chatbot controls and receipt. Data modules provide menu and fictional restaurant details.</div></details>
+<div class="connector" aria-hidden="true">↓</div>
+<details class="flow-step">
+<summary>04 · Order controller and utilities</summary>
+<div>Only the ordering page initializes the order controller. The controller delegates parsing and calculations to validation and pricing utilities, then redraws the interface from state.</div></details>
+<div class="connector" aria-hidden="true">↓</div>
+<details class="flow-step">
+<summary>05 · DOM and receipt</summary>
+<div>Chat messages, step-specific prompts, answer chips, totals and receipt lines reflect the current state. Customer text is inserted via textContent rather than parsed as markup.</div></details></div>
+<h3>Separation of responsibilities</h3>
+<p>Page components describe presentation, data modules store relatively stable information, and the controller coordinates changing order state. Validation and pricing functions isolate the business rules. The receipt does not maintain a separate copy of order totals.</p>
+<h3>Documentation boundary</h3>
+<p>This guide is a self-contained static page on the same GitHub Pages site. Its styles and interaction code are independent of the ordering runtime. Its examples reflect the current deployed-site code, not a second project or deployment.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="ordering-flow" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">06 / Inside the kitchen</div>
+<h2>The recipe</h2>
+<p class="lede">Follow Alex through the order state machine.</p></header>
+<div class="section-body">
+<p>The controller starts with a fresh order, an empty current pizza and the name step. Valid answers advance the state; invalid answers keep the current step and display feedback. Each configured pizza becomes an itemized line only when a valid quantity is committed.</p>
+<div class="flow-grid">
+<details class="flow-step">
+<summary>01 · Customer name</summary>
+<div>Normalize whitespace, validate a nonblank name, then ask for the first size.</div></details>
+<details class="flow-step">
+<summary>02 · Configure a pizza</summary>
+<div>Size → toppings → crust → quantity. The selected size supplies the unit price. Quantity commits the pizza line and updates the receipt.</div></details>
+<details class="flow-step">
+<summary>03 · Add another pizza?</summary>
+<div>Yes loops to size with a fresh pizza object. No moves to fulfillment.</div></details>
+<details class="flow-step">
+<summary>04 · Fulfillment</summary>
+<div>Carryout adds no fee; delivery adds $5.00. Both move to payment.</div></details>
+<details class="flow-step">
+<summary>05 · Payment</summary>
+<div>Cash skips demo-card fields. Card asks for a fictional number, expiration and CVV.</div></details>
+<details class="flow-step">
+<summary>06 · Delivery tip</summary>
+<div>Delivery asks for an optional dollar tip (enter 0 to skip). Carryout bypasses this step.</div></details>
+<details class="flow-step">
+<summary>07 · Finish ticket</summary>
+<div>Compute final totals and coupon eligibility, mark the order complete, show a five-step simulated countdown and estimated pickup/delivery time.</div></details>
+<details class="flow-step">
+<summary>08 · Another order?</summary>
+<div>Yes resets all order and chat state. No closes the ticket. The restart control also resets the order.</div></details></div>
+<h3>Order state</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="State field table">
+<table>
+<thead>
+<tr><th scope="col">State field</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr><th scope=row><code>customerName</code></th><td>Normalized name on the ticket.</td></tr>
+<tr><th scope=row><code>currentPizza</code></th><td>Draft size, unit price, toppings, crust and quantity before a line is committed.</td></tr>
+<tr><th scope=row><code>pizzas</code></th><td>Committed lines with a session ID, configuration, quantity and rounded line total.</td></tr>
+<tr><th scope=row><code>addAnother</code></th><td>Last answer to the add-another-pizza question.</td></tr>
+<tr><th scope=row><code>fulfillment</code></th><td>Carry out or delivery.</td></tr>
+<tr><th scope=row><code>paymentMethod</code>, <code>card</code></th><td>Cash or card; accepted demo card state retains only the last four digits.</td></tr>
+<tr><th scope=row><code>tip</code></th><td>Optional driver tip; starts at zero.</td></tr>
+<tr><th scope=row><code>couponEarned</code>, <code>orderStatus</code>, <code>complete</code></th><td>Completion state and simulated status.</td></tr></tbody></table></div>
+<h3>State behavior</h3>
+<p>Accepted answers update state before refreshing prompts and the receipt. A rejection does not advance the step. Reset creates a new order rather than mutating an old ticket. The countdown is simulated (five 250 ms delays), not a real preparation timer.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="pricing" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">07 / Inside the kitchen</div>
+<h2>The receipt</h2>
+<p class="lede">Transparent calculations with a working multi-pizza pricing example.</p></header>
+<div class="section-body">
+<div class="table-scroll" tabindex="0" role="region" aria-label="Rule table">
+<table>
+<thead>
+<tr><th scope="col">Rule</th><th scope="col">Current behavior</th></tr></thead>
+<tbody>
+<tr><th scope=row>Small / medium / large</th><td>$8.99 / $13.99 / $17.99 per pizza.</td></tr>
+<tr><th scope=row>Line total</th><td>Size price × quantity, rounded to cents.</td></tr>
+<tr><th scope=row>Subtotal</th><td>Sum of committed line totals, rounded to cents.</td></tr>
+<tr><th scope=row>Tax</th><td>10% of pizza subtotal, rounded to cents.</td></tr>
+<tr><th scope=row>Carryout / delivery</th><td>$0.00 / $5.00 per order.</td></tr>
+<tr><th scope=row>Driver tip</th><td>Optional delivery-only amount; $0–$200 inclusive.</td></tr>
+<tr><th scope=row>Total cost (separate field)</th><td>Subtotal + delivery fee.</td></tr>
+<tr><th scope=row>Checkout total</th><td>Subtotal + tax + delivery fee + tip.</td></tr>
+<tr><th scope=row>Coupon</th><td>$10 toward a future order when the checkout total is at least $50; not a discount on this order.</td></tr>
+<tr><th scope=row>Estimated time</th><td>Carryout: 20–25 minutes; delivery: 35–45 minutes (simulated).</td></tr></tbody></table></div>
+<aside class="note"><strong>Current menu discrepancy</strong>
+<p>Pan and deep-dish crusts are advertised at +$2.50 and +$5.00, respectively, but checkout uses only the size price. The calculator reflects actual checkout behavior, not advertised surcharges. Toppings have no checkout surcharge.</p>
+</aside>
+<div class="calculator" id="pricing-calculator">
+<div class="calc-controls">
+<div class="kicker">Interactive example</div>
+<h3>Build a test ticket</h3>
+<p>Try multiple pizza lines without placing an order. No information is sent or saved.</p>
+<div id="pizza-lines"></div><button type="button" class="button secondary" id="add-line">+ Add pizza line</button>
+<fieldset><legend>Fulfillment</legend><label class="radio"><input type="radio" name="fulfillment" value="carry out" checked> Carryout</label><label class="radio"><input type="radio" name="fulfillment" value="delivery"> Delivery</label></fieldset>
+<div id="tip-wrap" hidden><label for="calc-tip">Driver tip ($)</label><input id="calc-tip" type="number" min="0" max="200" step="0.01" value="0" inputmode="decimal"></div>
+<p id="calc-error" role="status" class="error"></p><button type="button" class="button secondary" id="reset-calc">Reset example</button></div>
+<div class="receipt" aria-live="polite" aria-atomic="true">
+<div class="receipt-brand">PIZZA PLANET</div>
+<p class="receipt-label">DEVELOPER TEST TICKET</p>
+<div class="receipt-lines" id="receipt-lines"></div><dl>
+<div><dt>Subtotal</dt><dd id="calc-subtotal">$0.00</dd></div>
+<div><dt>Tax (10%)</dt><dd id="calc-tax">$0.00</dd></div>
+<div><dt>Delivery fee</dt><dd id="calc-fee">$0.00</dd></div>
+<div><dt>Tip</dt><dd id="calc-tip-total">$0.00</dd></div>
+<div><dt>Subtotal + fee</dt><dd id="calc-cost">$0.00</dd></div>
+<div class="receipt-total"><dt>Total</dt><dd id="calc-total">$0.00</dd></div></dl>
+<p id="calc-coupon" class="coupon" hidden>$10 future-order coupon earned!</p>
+<p class="receipt-label">DEMO ONLY • NOT A REAL ORDER</p></div></div>
+<h3>Worked example</h3>
+<p>Two medium pizzas for delivery with a $5.00 tip: $27.98 subtotal + $2.80 tax + $5.00 delivery + $5.00 tip = <strong>$40.78</strong>. This is below the coupon threshold.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="validation" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">08 / Inside the kitchen</div>
+<h2>Quality control</h2>
+<p class="lede">Input rules and feedback for every supported order step.</p></header>
+<div class="section-body">
+<div class="table-scroll" tabindex="0" role="region" aria-label="Input table">
+<table>
+<thead>
+<tr><th scope="col">Input</th><th scope="col">Accepted values and normalization</th></tr></thead>
+<tbody>
+<tr><th scope=row>Name</th><td>Nonblank, repeated whitespace collapsed, maximum 40 characters.</td></tr>
+<tr><th scope=row>Size</th><td>Small, medium or large; trimmed and case-insensitive.</td></tr>
+<tr><th scope=row>Toppings</th><td>Nonblank, whitespace-separated free text; normalized to lowercase tokens. Use cheese for no extras.</td></tr>
+<tr><th scope=row>Crust</th><td>Thin, thick, pan or deep dish; whitespace and case normalized.</td></tr>
+<tr><th scope=row>Quantity</th><td>Whole number from 1 through 50 per configured pizza line.</td></tr>
+<tr><th scope=row>Yes / no</th><td>Yes, y, no or n (case-insensitive).</td></tr>
+<tr><th scope=row>Fulfillment</th><td>Carry out, carryout, pickup, pick up or delivery.</td></tr>
+<tr><th scope=row>Payment</th><td>Cash or card; credit/debit aliases accepted.</td></tr>
+<tr><th scope=row>Demo card number</th><td>13–19 digits after removing spaces and hyphens; no real verification.</td></tr>
+<tr><th scope=row>Expiration</th><td>Valid month 01–12, two- or four-digit year; normalized to MM/YY. No check that the date is in the future.</td></tr>
+<tr><th scope=row>CVV</th><td>Three or four digits, fictional only.</td></tr>
+<tr><th scope=row>Tip</th><td>Nonnegative dollar amount up to $200 inclusive, at most two decimals; optional leading dollar sign.</td></tr></tbody></table></div>
+<h3>Error handling</h3>
+<p>Validation returns a success value or an error message. The controller echoes the rejected answer, shows the error in the conversation and feedback region, marks the field invalid, and keeps the same step. Valid answers clear error state.</p>
+<aside class="note"><strong>Privacy and demo data</strong>
+<p>Accepted card numbers are masked in the chat and reduced to their last four digits in order state; accepted CVV is masked. The accepted expiration appears in the transcript. Rejected inputs may be echoed as entered. Do not enter real card numbers, addresses or personal details.</p>
+</aside></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="design" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">09 / House style</div>
+<h2>House style</h2>
+<p class="lede">A retro neighborhood-pizzeria design with practical interface patterns.</p></header>
+<div class="section-body">
+<p>The visual identity uses bold dark outlines, offset shadows, red and yellow accents, checkerboard details and cool neutral surfaces. The ordering layout separates the conversation from the receipt on wider screens and adapts to narrower layouts. The menu, story and visit pages reuse the same branding.</p>
+<h3>Color palette</h3>
+<p>All 16 named tokens from the deployed site's shared stylesheet are listed below. Select any square to copy its hex value.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Swatch table">
+<table>
+<thead>
+<tr><th scope="col">Swatch</th><th scope="col">CSS token</th><th scope="col">Hex</th><th scope="col">Interface use</th></tr></thead>
+<tbody>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#11161C" aria-label="Copy #11161C" title="Copy #11161C"><img src="swatches/11161c.png" width="32" height="32" alt="#11161C color"></button></th><td><code>--ink-black</code></td><td><code>#11161C</code></td><td>Main text, outlines, borders, and offset shadows</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#5E6B78" aria-label="Copy #5E6B78" title="Copy #5E6B78"><img src="swatches/5e6b78.png" width="32" height="32" alt="#5E6B78 color"></button></th><td><code>--slate-gray</code></td><td><code>#5E6B78</code></td><td>Secondary text and muted interface copy</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#AEB9C6" aria-label="Copy #AEB9C6" title="Copy #AEB9C6"><img src="swatches/aeb9c6.png" width="32" height="32" alt="#AEB9C6 color"></button></th><td><code>--fog-gray</code></td><td><code>#AEB9C6</code></td><td>Neutral borders and subdued accents</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#C3CCD6" aria-label="Copy #C3CCD6" title="Copy #C3CCD6"><img src="swatches/c3ccd6.png" width="32" height="32" alt="#C3CCD6 color"></button></th><td><code>--mist-gray</code></td><td><code>#C3CCD6</code></td><td>Soft neutral separators and backgrounds</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#AEB9C6" aria-label="Copy #AEB9C6" title="Copy #AEB9C6"><img src="swatches/aeb9c6.png" width="32" height="32" alt="#AEB9C6 color"></button></th><td><code>--haze-gray</code></td><td><code>#AEB9C6</code></td><td>Alternate muted gray accents</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#F4F7FA" aria-label="Copy #F4F7FA" title="Copy #F4F7FA"><img src="swatches/f4f7fa.png" width="32" height="32" alt="#F4F7FA color"></button></th><td><code>--ice-gray</code></td><td><code>#F4F7FA</code></td><td>Pale page and section backgrounds</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#FFFFFF" aria-label="Copy #FFFFFF" title="Copy #FFFFFF"><img src="swatches/ffffff.png" width="32" height="32" alt="#FFFFFF color"></button></th><td><code>--pure-white</code></td><td><code>#FFFFFF</code></td><td>White panels, controls, and foreground surfaces</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#F8FAFC" aria-label="Copy #F8FAFC" title="Copy #F8FAFC"><img src="swatches/f8fafc.png" width="32" height="32" alt="#F8FAFC color"></button></th><td><code>--cool-white</code></td><td><code>#F8FAFC</code></td><td>Light card and section surfaces</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#EEF2F6" aria-label="Copy #EEF2F6" title="Copy #EEF2F6"><img src="swatches/eef2f6.png" width="32" height="32" alt="#EEF2F6 color"></button></th><td><code>--soft-gray</code></td><td><code>#EEF2F6</code></td><td>Subtle gray panel and navigation backgrounds</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#DCE3EB" aria-label="Copy #DCE3EB" title="Copy #DCE3EB"><img src="swatches/dce3eb.png" width="32" height="32" alt="#DCE3EB color"></button></th><td><code>--brand-hero-gray</code></td><td><code>#DCE3EB</code></td><td>Muted gray background for branded hero treatments</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#FFD166" aria-label="Copy #FFD166" title="Copy #FFD166"><img src="swatches/ffd166.png" width="32" height="32" alt="#FFD166 color"></button></th><td><code>--pizza-yellow</code></td><td><code>#FFD166</code></td><td>Yellow call-to-action buttons and highlighted surfaces</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#D2451F" aria-label="Copy #D2451F" title="Copy #D2451F"><img src="swatches/d2451f.png" width="32" height="32" alt="#D2451F color"></button></th><td><code>--pizza-red</code></td><td><code>#D2451F</code></td><td>Red brand accents, prominent messages, and actions</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#C02739" aria-label="Copy #C02739" title="Copy #C02739"><img src="swatches/c02739.png" width="32" height="32" alt="#C02739 color"></button></th><td><code>--cherry-red</code></td><td><code>#C02739</code></td><td>Deeper red accents and emphasis</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#4F7A3F" aria-label="Copy #4F7A3F" title="Copy #4F7A3F"><img src="swatches/4f7a3f.png" width="32" height="32" alt="#4F7A3F color"></button></th><td><code>--herb-green</code></td><td><code>#4F7A3F</code></td><td>Green success or positive-status accents</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#48515B" aria-label="Copy #48515B" title="Copy #48515B"><img src="swatches/48515b.png" width="32" height="32" alt="#48515B color"></button></th><td><code>--receipt-shadow-gray</code></td><td><code>#48515B</code></td><td>Receipt shadow and depth treatments</td></tr>
+<tr><th scope=row><button class="swatch-button" type="button" data-copy="#3A434E" aria-label="Copy #3A434E" title="Copy #3A434E"><img src="swatches/3a434e.png" width="32" height="32" alt="#3A434E color"></button></th><td><code>--footer-rule-gray</code></td><td><code>#3A434E</code></td><td>Footer rules and dividers</td></tr></tbody></table></div>
+<h3>Typography</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Typeface table">
+<table>
+<thead>
+<tr><th scope="col">Typeface</th><th scope="col">Role</th></tr></thead>
+<tbody>
+<tr><th scope=row>Nunito</th><td>Body copy and interface controls.</td></tr>
+<tr><th scope=row>Alfa Slab One</th><td>Display headings and expressive section titles.</td></tr>
+<tr><th scope=row>PizzaPlanetName</th><td>Local CSS alias for the brand typeface (Galaxy 1); rights remain unverified.</td></tr>
+<tr><th scope=row>System fallbacks</th><td>System UI, serif and Impact fallbacks where appropriate.</td></tr></tbody></table></div>
+<h3>Reusable interface patterns</h3>
+<div class="cards">
+<div class="mini-card"><span class="card-no">01</span>
+<h3>Checkerboard strip</h3>
+<p>Connects branded page regions and the navigation.</p></div>
+<div class="mini-card"><span class="card-no">02</span>
+<h3>Offset shadows</h3>
+<p>Dark outlines and offset depth distinguish cards and prominent controls.</p></div>
+<div class="mini-card"><span class="card-no">03</span>
+<h3>Live receipt</h3>
+<p>Paper-like frame, itemized rows and prominent totals.</p></div>
+<div class="mini-card"><span class="card-no">04</span>
+<h3>Answer chips</h3>
+<p>Shortcuts to common responses; the text field remains available.</p></div></div>
+<h3>Responsive behavior</h3>
+<p>The layout adapts to narrow screens, the header exposes mobile navigation, and the receipt follows the ordering content when side-by-side space is unavailable. Focus states and reduced-motion handling are part of the shared styles.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="structure" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">10 / House style</div>
+<h2>The pantry</h2>
+<p class="lede">Explore the file organization of the GitHub Pages website.</p></header>
+<div class="section-body">
+<p>The tree below covers the deployed website, its static documentation, and supporting repository files. Expand a folder to see its contents. It deliberately excludes non-website material.</p>
+<div class="tree-tools"><button type="button" class="button secondary" data-tree="open">Expand all</button><button type="button" class="button secondary" data-tree="close">Collapse all</button></div>
+<div class="file-tree" id="file-tree"><strong>pizza-planet/</strong>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> .github/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> workflows/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> format-check.yml</li>
+<li class="tree-file"><span aria-hidden="true">·</span> format.yml</li></ul></details></li></ul></details></li>
+<li>
+<details open>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> docs/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> swatches/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> 11161c.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> 3a434e.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> 48515b.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> 4f7a3f.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> 5e6b78.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> aeb9c6.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> c02739.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> c3ccd6.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> d2451f.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> dce3eb.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> eef2f6.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> f4f7fa.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> f8fafc.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ffd166.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ffffff.png</li></ul></details></li>
+<li class="tree-file"><span aria-hidden="true">·</span> docs.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> docs.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> index.html</li></ul></details></li>
+<li>
+<details open>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> pages/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> menu.html</li>
+<li class="tree-file"><span aria-hidden="true">·</span> order.html</li>
+<li class="tree-file"><span aria-hidden="true">·</span> story.html</li>
+<li class="tree-file"><span aria-hidden="true">·</span> visit.html</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> public/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> fonts/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> brand-name.ttf</li></ul></details></li>
+<li class="tree-file"><span aria-hidden="true">·</span> hero-pizza.jpg</li>
+<li class="tree-file"><span aria-hidden="true">·</span> pizza-oven.jpg</li>
+<li class="tree-file"><span aria-hidden="true">·</span> pizza-planet-logo.png</li>
+<li class="tree-file"><span aria-hidden="true">·</span> pizza-planet-shop.jpg</li>
+<li class="tree-file"><span aria-hidden="true">·</span> pizza-sides.jpg</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> src/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> components/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> chat/</summary>
+<ul>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> answer/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerBar.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerChips.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerCompleteState.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerFeedback.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerForm.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerPrompt.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> AnswerResetButton.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> receipt/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptCoupon.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptFootnote.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptHeader.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptPanel.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptPaper.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptPizzaList.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptRow.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptStatus.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptSummary.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> ReceiptTotals.js</li></ul></details></li>
+<li class="tree-file"><span aria-hidden="true">·</span> ChatThread.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MessageBubble.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> layout/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> FooterBrand.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> FooterFindUs.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> FooterHours.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> FooterLegal.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> HeaderLogo.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> HeaderMenuButton.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> HeaderMobileMenu.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> HeaderNav.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> HeaderPhoneLink.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> SiteFooter.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> SiteHeader.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> menu/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuCrusts.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuCta.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuHeader.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuSides.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuSizeCard.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuSizes.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuToppings.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> order/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderChatPanel.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderChatPanelHeader.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderDemoNotice.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderHero.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderReceiptColumn.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> story/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryCta.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryHeader.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryMilestone.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryOvenFigure.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryTimeline.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> ui/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> CheckerStrip.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> visit/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitAddressTile.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitContactCard.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitCta.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitDeliveryTile.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitHeader.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitHours.js</li></ul></details></li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> controllers/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> orderChatController.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> data/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> menu.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> navigation.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> site.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> pages/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> MenuPage.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> OrderPage.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> StoryPage.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> VisitPage.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> styles/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> brand-fonts.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> menu.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> not-found.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> order.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> shared.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> story.css</li>
+<li class="tree-file"><span aria-hidden="true">·</span> visit.css</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> types/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> order.js</li></ul></details></li>
+<li>
+<details>
+<summary><span class="folder-icon" aria-hidden="true">▸</span> utils/</summary>
+<ul>
+<li class="tree-file"><span aria-hidden="true">·</span> pricing.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> validation.js</li></ul></details></li>
+<li class="tree-file"><span aria-hidden="true">·</span> App.js</li>
+<li class="tree-file"><span aria-hidden="true">·</span> index.js</li></ul></details></li>
+<li class="tree-file"><span aria-hidden="true">·</span> 404.html</li>
+<li class="tree-file"><span aria-hidden="true">·</span> index.html</li>
+<li class="tree-file"><span aria-hidden="true">·</span> LICENSE</li>
+<li class="tree-file"><span aria-hidden="true">·</span> README.md</li>
+<li class="tree-file"><span aria-hidden="true">·</span> THIRD_PARTY_NOTICES.md</li></ul></div>
+<h3>Where to make changes</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Area table">
+<table>
+<thead>
+<tr><th scope="col">Area</th><th scope="col">Responsibility</th></tr></thead>
+<tbody>
+<tr><th scope=row>Page documents</th><td>HTML metadata, page-specific styles and the entry module.</td></tr>
+<tr><th scope=row>Public assets</th><td>Logo and restaurant imagery used by the live website.</td></tr>
+<tr><th scope=row>Website implementation</th><td>Shared rendering, page components, ordering controller, data, utility modules and styles.</td></tr>
+<tr><th scope=row>Documentation folder</th><td>Independent documentation HTML, CSS, JavaScript and swatches.</td></tr>
+<tr><th scope=row>Repository metadata</th><td>README, proprietary license, third-party notices and formatting workflows.</td></tr></tbody></table></div></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="deployment" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">11 / Service notes</div>
+<h2>Ready for delivery</h2>
+<p class="lede">Publish the website and documentation together on GitHub Pages.</p></header>
+<div class="section-body">
+<ol class="ticket-list">
+<li><strong>Keep the repository layout intact.</strong>
+<p>Place the updated files at the repository root. Do not upload an extra enclosing project folder.</p></li>
+<li><strong>Check GitHub Pages settings.</strong>
+<p>For the existing branch-based deployment, open repository Settings → Pages, choose Deploy from a branch, select <code>main</code> and <code>/(root)</code>, and save if changes are necessary.</p></li>
+<li><strong>Commit and push.</strong>
+<p>Include the updated README and documentation folder. The same GitHub Pages deployment serves both the ordering website and this guide.</p></li>
+<li><strong>Verify the published website.</strong>
+<p>Open the root, follow the footer documentation link, test deep links, check all page navigation and repeat a sample order on desktop and mobile.</p></li></ol>
+<aside class="note"><strong>One deployment only</strong>
+<p>There is no separate docs hosting, GitBook or Mintlify service, application backend or alternate live project. This guide uses relative links so the site can remain portable under a repository subpath.</p>
+</aside></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="testing" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">12 / Service notes</div>
+<h2>Testing &amp; accessibility</h2>
+<p class="lede">A practical verification checklist for the live application.</p></header>
+<div class="section-body">
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scenario table">
+<table>
+<thead>
+<tr><th scope="col">Scenario</th><th scope="col">Expected result</th></tr></thead>
+<tbody>
+<tr><th scope=row>Fresh order</th><td>Name prompt appears; receipt starts empty and totals are zero.</td></tr>
+<tr><th scope=row>Invalid name, size or quantity</th><td>Feedback appears; step does not advance; a corrected answer succeeds.</td></tr>
+<tr><th scope=row>Two pizza configurations</th><td>Both lines appear independently; quantities and subtotal agree.</td></tr>
+<tr><th scope=row>Carryout + cash</th><td>No delivery fee or tip question; completion follows payment.</td></tr>
+<tr><th scope=row>Delivery + cash</th><td>Delivery fee appears; tip prompt accepts 0 or a valid amount.</td></tr>
+<tr><th scope=row>Card checkout</th><td>Fictional fields only; accepted number/CVV masked; carryout skips tip.</td></tr>
+<tr><th scope=row>Coupon threshold</th><td>A final total of $50 or more earns a future-order coupon; no current discount.</td></tr>
+<tr><th scope=row>Reset or another order</th><td>Previous receipt, state and transcript clear.</td></tr>
+<tr><th scope=row>Narrow viewport / keyboard</th><td>Navigation and controls remain usable; no important content clipped.</td></tr>
+<tr><th scope=row>Docs interactions</th><td>Search, anchor links, copy controls, flow panels, file tree and pricing example work.</td></tr></tbody></table></div>
+<h3>Accessibility considerations</h3>
+<p>The website uses semantic page structure, a skip link, focus-visible styles, native form controls, a live chat log, validation feedback and reduced-motion handling. This documentation includes heading hierarchy, keyboard-operable controls, visible focus, meaningful labels, a status region and a reduced-motion fallback. These features do not establish formal WCAG conformance; screen-reader and cross-browser audits remain future work.</p>
+<h3>Browser support</h3>
+<p>Use a current browser supporting native JavaScript modules, modern CSS layout and standard DOM APIs. The receipt outline uses ResizeObserver with a resize-event fallback. External Google Fonts may fall back if unavailable.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="limitations" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">13 / Service notes</div>
+<h2>Still in the oven</h2>
+<p class="lede">Scope, known gaps and honest boundaries.</p></header>
+<div class="section-body">
+<ul>
+<li>Fictional restaurant content; no real ordering, kitchen, delivery or payment processing.</li>
+<li>Order state is held in browser memory, with no account, database or persistent cart.</li>
+<li>The menu includes sides, drinks and sweets not supported by the ordering chatbot.</li>
+<li>Pan and deep-dish crust surcharges are displayed but not included in checkout.</li>
+<li>Card checks validate formatting, not real payment eligibility or card authenticity. Rejected values may be visible in the transcript.</li>
+<li>Reset during the simulated completion countdown can leave delayed messages from the prior order because the countdown is not cancelled by reset.</li>
+<li>Locally bundled brand font and image provenance require independent rights verification before public distribution.</li></ul>
+<h3>Future enhancements</h3>
+<ul>
+<li>Reconcile menu surcharges with the checkout pricing model.</li>
+<li>Support configurable toppings, sides, drinks and associated prices.</li>
+<li>Introduce automated tests for pricing, validation, state branches and countdown reset behavior.</li>
+<li>Improve demo-card error redaction and complete a keyboard and screen-reader review.</li>
+<li>Consider persistent carts or a real compliant backend only if the scope changes beyond a portfolio demonstration.</li></ul></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+<section class="doc-section" id="license" data-doc-section tabindex="-1">
+<header class="section-head">
+<div class="kicker">14 / Service notes</div>
+<h2>The fine print</h2>
+<p class="lede">Copyright, ownership and asset notices.</p></header>
+<div class="section-body">
+<p>Copyright © 2026 Alysha Pursley. All rights reserved in the author's original contributions. The project is proprietary; consult the repository's <a href="../LICENSE">LICENSE</a> for its applicable terms. Suggestions and bug reports do not grant permission to reuse or redistribute original project materials.</p>
+<p>The website requests Nunito and Alfa Slab One through Google Fonts. The bundled Galaxy 1 brand typeface and the supplied restaurant imagery have unverified redistribution rights. See <a href="../THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a> for identified materials, metadata and license details.</p>
+<p>For bug reports, include the page or ordering step, the expected and actual behavior, reproduction steps and browser/device information. Never include real payment or personal data.</p></div>
+<div class="section-end"><a href="#top">Back to top ↑</a></div>
+</section>
+</article>
+    </div>
+  </main>
+  <footer class="site-footer">
+<div class="footer-inner">
+<div><span class="brand-name">Pizza Planet</span>
+<p>Behind the Counter · Developer documentation</p></div>
+<nav aria-label="Footer"><a href="../pages/order.html">Ordering demo</a><a href="#top">Back to top ↑</a></nav></div>
+<div class="footer-rule">© 2026 Alysha Pursley. All rights reserved. · Fictional portfolio demonstration.</div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
