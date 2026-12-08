@@ -104,13 +104,12 @@
   }
 }
 
-.not-found-mobile-menu nav a[aria-current="page"],
-.nav a[aria-current="page"] {
+.not-found-mobile-menu nav a[aria-current='page'],
+.nav a[aria-current='page'] {
   background: var(--pizza-yellow);
 }
 
 @media (max-width: 767px) {
-
   .not-found__content {
     box-shadow: 5px 5px 0 var(--ink-black);
   }

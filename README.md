@@ -47,18 +47,19 @@ Date: August 2026
 ---
 
 ## Table of Contents 📖
-* [Project Overview 🔎](#project-overview)
-* [Design Style and Inspiration 🎨](#design-style-and-inspiration)
-* [Key Features ✨](#key-features)
-* [Tech Stack 🛠️](#tech-stack)
-* [Live Demo 🚀](#live-demo)
-* [Developer Documentation 📖](#developer-documentation)
-* [Installation 📦](#installation)
-* [Project Scope and Limitations 📌](#project-scope-and-limitations)
-* [Contributing 🤝](#contributing)
-* [License 📜](#license)
-* [Important Links 🔗](#important-links)
-* [Attribution ℹ️](#attribution)
+
+- [Project Overview 🔎](#project-overview)
+- [Design Style and Inspiration 🎨](#design-style-and-inspiration)
+- [Key Features ✨](#key-features)
+- [Tech Stack 🛠️](#tech-stack)
+- [Live Demo 🚀](#live-demo)
+- [Developer Documentation 📖](#developer-documentation)
+- [Installation 📦](#installation)
+- [Project Scope and Limitations 📌](#project-scope-and-limitations)
+- [Contributing 🤝](#contributing)
+- [License 📜](#license)
+- [Important Links 🔗](#important-links)
+- [Attribution ℹ️](#attribution)
 
 ---
 
@@ -108,14 +109,14 @@ See [House Style](https://thewebwitch3.github.io/pizza-planet/docs/#design) for 
 <details open>
 <summary><h2><strong>Tech Stack 🛠️</strong></h2></summary>
 
-| Technology | What I Use It For |
-| --- | --- |
-| HTML5 | Semantic page structure and native controls |
-| CSS3 | Responsive layouts, branding, and reusable styles |
+| Technology              | What I Use It For                                                               |
+| ----------------------- | ------------------------------------------------------------------------------- |
+| HTML5                   | Semantic page structure and native controls                                     |
+| CSS3                    | Responsive layouts, branding, and reusable styles                               |
 | JavaScript (ES modules) | Components, ordering state, validation, pricing, and documentation interactions |
-| GitHub Pages | Static hosting for the website and documentation |
-| GitHub Actions | Repository formatting and formatting checks |
-| Google Fonts | Runtime loading of Nunito and Alfa Slab One |
+| GitHub Pages            | Static hosting for the website and documentation                                |
+| GitHub Actions          | Repository formatting and formatting checks                                     |
+| Google Fonts            | Runtime loading of Nunito and Alfa Slab One                                     |
 
 </details>
 
@@ -128,14 +129,14 @@ See [House Style](https://thewebwitch3.github.io/pizza-planet/docs/#design) for 
 
 [Open the Pizza Planet live demo](https://thewebwitch3.github.io/pizza-planet/)
 
-| Page | Description |
-| --- | --- |
-| [Order](https://thewebwitch3.github.io/pizza-planet/pages/order.html) | Conversational ordering and live receipt |
-| [Menu](https://thewebwitch3.github.io/pizza-planet/pages/menu.html) | Pizza sizes, crusts, toppings, sides, and drinks |
-| [Our Story](https://thewebwitch3.github.io/pizza-planet/pages/story.html) | Fictional restaurant history |
-| [Visit](https://thewebwitch3.github.io/pizza-planet/pages/visit.html) | Fictional location, contact information, and hours |
-| [Docs](https://thewebwitch3.github.io/pizza-planet/docs/) | Complete developer documentation |
-| [404 Page](https://thewebwitch3.github.io/pizza-planet/404.html) | Branded missing-page experience |
+| Page                                                                      | Description                                        |
+| ------------------------------------------------------------------------- | -------------------------------------------------- |
+| [Order](https://thewebwitch3.github.io/pizza-planet/pages/order.html)     | Conversational ordering and live receipt           |
+| [Menu](https://thewebwitch3.github.io/pizza-planet/pages/menu.html)       | Pizza sizes, crusts, toppings, sides, and drinks   |
+| [Our Story](https://thewebwitch3.github.io/pizza-planet/pages/story.html) | Fictional restaurant history                       |
+| [Visit](https://thewebwitch3.github.io/pizza-planet/pages/visit.html)     | Fictional location, contact information, and hours |
+| [Docs](https://thewebwitch3.github.io/pizza-planet/docs/)                 | Complete developer documentation                   |
+| [404 Page](https://thewebwitch3.github.io/pizza-planet/404.html)          | Branded missing-page experience                    |
 
 </details>
 
@@ -148,18 +149,18 @@ See [House Style](https://thewebwitch3.github.io/pizza-planet/docs/#design) for 
 
 **[Behind the Counter](https://thewebwitch3.github.io/pizza-planet/docs/)** is the complete technical guide for the GitHub Pages website. The documentation is part of the same live project, not a separate deployment.
 
-| Documentation | Topics |
-| --- | --- |
-| [Getting Started](https://thewebwitch3.github.io/pizza-planet/docs/#getting-started) | Setup and local execution |
-| [Architecture](https://thewebwitch3.github.io/pizza-planet/docs/#architecture) | Components and application structure |
-| [Ordering Logic](https://thewebwitch3.github.io/pizza-planet/docs/#ordering-flow) | Chatbot flow and state management |
-| [Pricing](https://thewebwitch3.github.io/pizza-planet/docs/#pricing) | Pricing rules and interactive calculator |
-| [Validation](https://thewebwitch3.github.io/pizza-planet/docs/#validation) | Input validation and error handling |
-| [Design System](https://thewebwitch3.github.io/pizza-planet/docs/#design) | Full color palette, square swatches, and typography |
-| [Project Structure](https://thewebwitch3.github.io/pizza-planet/docs/#structure) | Expandable file and folder tree |
-| [Deployment](https://thewebwitch3.github.io/pizza-planet/docs/#deployment) | GitHub Pages setup |
-| [Testing](https://thewebwitch3.github.io/pizza-planet/docs/#testing) | Testing and accessibility |
-| [Limitations](https://thewebwitch3.github.io/pizza-planet/docs/#limitations) | Known limitations and future improvements |
+| Documentation                                                                        | Topics                                              |
+| ------------------------------------------------------------------------------------ | --------------------------------------------------- |
+| [Getting Started](https://thewebwitch3.github.io/pizza-planet/docs/#getting-started) | Setup and local execution                           |
+| [Architecture](https://thewebwitch3.github.io/pizza-planet/docs/#architecture)       | Components and application structure                |
+| [Ordering Logic](https://thewebwitch3.github.io/pizza-planet/docs/#ordering-flow)    | Chatbot flow and state management                   |
+| [Pricing](https://thewebwitch3.github.io/pizza-planet/docs/#pricing)                 | Pricing rules and interactive calculator            |
+| [Validation](https://thewebwitch3.github.io/pizza-planet/docs/#validation)           | Input validation and error handling                 |
+| [Design System](https://thewebwitch3.github.io/pizza-planet/docs/#design)            | Full color palette, square swatches, and typography |
+| [Project Structure](https://thewebwitch3.github.io/pizza-planet/docs/#structure)     | Expandable file and folder tree                     |
+| [Deployment](https://thewebwitch3.github.io/pizza-planet/docs/#deployment)           | GitHub Pages setup                                  |
+| [Testing](https://thewebwitch3.github.io/pizza-planet/docs/#testing)                 | Testing and accessibility                           |
+| [Limitations](https://thewebwitch3.github.io/pizza-planet/docs/#limitations)         | Known limitations and future improvements           |
 
 </details>
 
@@ -245,7 +246,7 @@ I retain ownership of my original project contributions only. External fonts and
 
 <div align="center">
 
-***Made with ❤️ and a bit of 🪄.***
+**_Made with ❤️ and a bit of 🪄._**
 
 **©️ 2026 Alysha Pursley. All Rights Reserved.**
 
