@@ -248,6 +248,6 @@ I retain ownership of my original project contributions only. External fonts and
 
 **_Made with ❤️ and a bit of 🪄._**
 
-**©️ 2026 Alysha Pursley (The Web Witch). All Rights Reserved.**
+**©️ 2026 Alysha Pursley. The Web Witch. All Rights Reserved.**
 
 </div>
