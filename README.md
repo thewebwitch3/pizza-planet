@@ -40,7 +40,7 @@ Date: August 2026
  
 <p><strong>A conversational pizza-ordering application that guides customers through an order one decision at a time while maintaining a live receipt with pizzas, quantities, tax, delivery fees, payment choices, tips, and the final total.</strong></p>
  
-<p><a href="https://apursley2012.github.io/pizza-planet/">Open the live project</a> · <a href="https://github.com/apursley2012/pizza-planet">View the repository</a> · <a href="https://github.com/apursley2012/pizza-planet/issues/new/choose">Report an issue or request an addition</a></p>
+<p><a href="https://thewebwitch3.github.io/pizza-planet/">Open the live project</a> · <a href="https://github.com/thewebwitch3/pizza-planet">View the repository</a> · <a href="https://github.com/thewebwitch3/pizza-planet/issues/new/choose">Report an issue or request an addition</a></p>
  
 </div>
 
@@ -136,7 +136,6 @@ See [House Style](https://thewebwitch3.github.io/pizza-planet/docs/#design) for 
 | [Our Story](https://thewebwitch3.github.io/pizza-planet/pages/story.html) | Fictional restaurant history                       |
 | [Visit](https://thewebwitch3.github.io/pizza-planet/pages/visit.html)     | Fictional location, contact information, and hours |
 | [Docs](https://thewebwitch3.github.io/pizza-planet/docs/)                 | Complete developer documentation                   |
-| [404 Page](https://thewebwitch3.github.io/pizza-planet/404.html)          | Branded missing-page experience                    |
 
 </details>
 
